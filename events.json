@@ -1,166 +1,6 @@
 {
- "updated": "2026-11-28T12:45:48+00:00",
+ "updated": "2026-11-29T12:59:43+00:00",
  "events": [
-  {
-   "id": "evt-SmbPKaRBrOYWc0d",
-   "name": "AI Health Hackathon Stockholm 2026",
-   "start": "2026-11-28T08:00:00.000Z",
-   "end": "2026-11-28T19:00:00.000Z",
-   "url": "https://luma.com/c261sgl6",
-   "cover": "https://images.lumacdn.com/uploads/oi/f1f049b6-4947-42ee-bbb3-cb0c5f0a0a02.jpg",
-   "place": "A, Östermalmsgatan 26A, Stockholm",
-   "online": false,
-   "hosts": [
-    "Mia de Bésche",
-    "Olof Berglund",
-    "Johanna Mjärdner"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "ai"
-   ]
-  },
-  {
-   "id": "meetup-317458938",
-   "name": "Ferris' Fika Forum #32",
-   "start": "2026-11-28T09:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-rust/events/317458938/",
-   "cover": "https://secure.meetupstatic.com/photos/event/3/c/4/9/600_535275433.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Rust"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games",
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317536013",
-   "name": "Founders Running Club :: Stockholm",
-   "start": "2026-11-28T09:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/founders-running-club-stockholm/events/317536013/",
-   "cover": null,
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Founders Running Club :: Stockholm"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "evt-PEMI5llG5zXSbLs",
-   "name": "Learn FPV Drone piloting",
-   "start": "2026-11-28T11:00:00.000Z",
-   "end": "2026-11-28T16:00:00.000Z",
-   "url": "https://luma.com/g1i0xzmr",
-   "cover": "https://images.lumacdn.com/uploads/fe/8e3fb974-e186-4798-8a4e-e13506d05043.jpg",
-   "place": "Huddinge",
-   "online": false,
-   "hosts": [
-    "Jonatan H",
-    "André T",
-    "Wille Å"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "evt-3g6FJmSlbYXmx4H",
-   "name": "IXDF Field Trip: Kungsträdgården Christmas Market",
-   "start": "2026-11-28T12:00:00.000Z",
-   "end": "2026-11-28T15:00:00.000Z",
-   "url": "https://luma.com/htrhz7cf",
-   "cover": "https://images.lumacdn.com/gallery-images/image-gen/christmas/naive-print-editorial-christmas-market-square-with-a-towering-tr.png",
-   "place": "Kungsträdgårdsgatan 13, Stockholm",
-   "online": false,
-   "hosts": [
-    "Laura Wiegand"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "arts"
-   ]
-  },
-  {
-   "id": "evt-AAe1WtAFKuwlDFN",
-   "name": "Repair Cafe' and Community banner workshop - Make Something Week",
-   "start": "2026-11-28T12:00:00.000Z",
-   "end": "2026-11-28T16:00:00.000Z",
-   "url": "https://luma.com/vfz7qk7u",
-   "cover": "https://images.lumacdn.com/uploads/de/b43be138-3e33-45a8-8c0d-b551dcb78995.jpg",
-   "place": "Mårtensdalsgatan 2-8, Stockholm",
-   "online": false,
-   "hosts": [
-    "Valentina Falconi",
-    "Jocie Chan",
-    "Zugania Zuniga"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "arts",
-    "climate"
-   ]
-  },
-  {
-   "id": "meetup-316739514",
-   "name": "Intercambio sueco español/Utbyte svenska spanska",
-   "start": "2026-11-28T13:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/los-suecanoles/events/316739514/",
-   "cover": "https://secure.meetupstatic.com/photos/event/a/a/b/d/600_498943709.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Los Suecañoles for Swedish/Spanish Language Exchange"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "evt-PDeCHgzw95gnLin",
-   "name": "THE RED STRING | An Immersive Art & Fashion Experience",
-   "start": "2026-11-28T18:00:00.000Z",
-   "end": "2026-11-28T20:30:00.000Z",
-   "url": "https://luma.com/ypu61hv5",
-   "cover": "https://images.lumacdn.com/uploads/6t/8710798d-c564-430c-8636-7a8ce7b5f30f.jpg",
-   "place": "Stockholm",
-   "online": false,
-   "hosts": [
-    "wear x rare"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "arts"
-   ]
-  },
   {
    "id": "meetup-317337850",
    "name": "November Writathon (Writing Marathon)",
@@ -363,25 +203,6 @@
    "online": false,
    "hosts": [
     "Stockholm Japanese Riichi Mahjong Meetups 🦆 Ankan Club"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "meetup-317150570",
-   "name": "@@Back in a cafe@@ Shogi in Stockholm",
-   "start": "2026-11-30T16:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/japanese-chess-in-stockholm/events/317150570/",
-   "cover": null,
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Japanese Chess in Stockholm"
    ],
    "sources": [
     "meetup"
@@ -920,7 +741,6 @@
     "meetup"
    ],
    "categories": [
-    "ai",
     "tech"
    ]
   },
@@ -1207,25 +1027,6 @@
    ]
   },
   {
-   "id": "meetup-317586100",
-   "name": "Destiny",
-   "start": "2026-12-02T17:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/psychology-discussion-fika/events/317586100/",
-   "cover": "https://secure.meetupstatic.com/photos/event/7/7/5/e/600_533970558.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Psychology Discussion Fika"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
    "id": "meetup-317597030",
    "name": "Simirthi, Self-Remembrance Meditation",
    "start": "2026-12-02T17:00:00.000Z",
@@ -1236,6 +1037,25 @@
    "online": false,
    "hosts": [
     "Dhyan Vimal Centre Stockholm Meetup Group"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
+   ]
+  },
+  {
+   "id": "meetup-317586100",
+   "name": "Destiny",
+   "start": "2026-12-02T17:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/psychology-discussion-fika/events/317586100/",
+   "cover": "https://secure.meetupstatic.com/photos/event/7/7/5/e/600_533970558.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Psychology Discussion Fika"
    ],
    "sources": [
     "meetup"
@@ -1949,12 +1769,15 @@
     "Xiaoxiao"
    ],
    "sources": [
-    "luma"
+    "luma",
+    "meetup"
    ],
    "categories": [
     "fitness",
-    "running"
-   ]
+    "running",
+    "tech"
+   ],
+   "alt_url": "https://www.meetup.com/founders-running-club-stockholm/events/317626698/"
   },
   {
    "id": "evt-pFxcs3GQ9KnvdZL",
@@ -2043,6 +1866,25 @@
    "online": false,
    "hosts": [
     "Stockholm Board Games & New Friends"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
+   ]
+  },
+  {
+   "id": "meetup-316739515",
+   "name": "Intercambio sueco español/Utbyte svenska spanska",
+   "start": "2026-12-05T13:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/los-suecanoles/events/316739515/",
+   "cover": "https://secure.meetupstatic.com/photos/event/a/a/b/d/600_498943709.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Los Suecañoles for Swedish/Spanish Language Exchange"
    ],
    "sources": [
     "meetup"
@@ -2230,25 +2072,6 @@
    ]
   },
   {
-   "id": "evt-C2klLgRSvSzSHxa",
-   "name": "Designer Games Night",
-   "start": "2026-12-07T16:00:00.000Z",
-   "end": "2026-12-07T18:30:00.000Z",
-   "url": "https://luma.com/h8cyycpl",
-   "cover": "https://images.lumacdn.com/gallery-images/bo/e5cec21a-fe60-4c18-a82c-d79a4c6bcfbb",
-   "place": "Sergels Torg 3, Stockholm",
-   "online": false,
-   "hosts": [
-    "Laura Wiegand"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
    "id": "meetup-317536854",
    "name": "Objective Knowledge kap.7",
    "start": "2026-12-07T17:00:00.000Z",
@@ -2323,6 +2146,26 @@
    "categories": [
     "tech",
     "climate"
+   ]
+  },
+  {
+   "id": "evt-mC4WBCRNRWeXErN",
+   "name": "LILLIUM MORPHIK an encounter with wearable art",
+   "start": "2026-12-08T15:00:00.000Z",
+   "end": "2026-12-08T17:00:00.000Z",
+   "url": "https://luma.com/87fqx3o6",
+   "cover": "https://images.lumacdn.com/uploads/yv/1bc713d1-1e5e-413f-8fa8-7db3813469e8.png",
+   "place": "Östermalmsgatan 46, Stockholm",
+   "online": false,
+   "hosts": [
+    "Claudia Patricia Niño",
+    "Liliana "
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "arts"
    ]
   },
   {
@@ -2465,6 +2308,25 @@
    ]
   },
   {
+   "id": "meetup-317393616",
+   "name": "From Zero to Your First AI-Generated GTM Setup: AI 101 || FREE Training",
+   "start": "2026-12-09T10:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/analytics-pioneers-stockholm/events/317393616/",
+   "cover": "https://secure.meetupstatic.com/photos/event/9/e/b/0/600_537100624.jpeg",
+   "place": "",
+   "online": true,
+   "hosts": [
+    "Analytics Pioneers Stockholm"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
    "id": "meetup-316484442",
    "name": "From API Platform to AI Gateway, Deep Dive",
    "start": "2026-12-09T15:00:00.000Z",
@@ -2571,12 +2433,12 @@
    "start": "2026-12-09T17:00:00.000Z",
    "end": "2026-12-09T20:00:00.000Z",
    "url": "https://luma.com/mf4jhih9",
-   "cover": "https://images.lumacdn.com/uploads/5x/28ddeee2-c75b-4d7b-9564-df1936e718d1.png",
+   "cover": "https://images.lumacdn.com/uploads/ah/83c37c59-1e46-4efd-a0a7-15871414ecc4.png",
    "place": "Sveavägen 76, Stockholm",
    "online": false,
    "hosts": [
     "AJ Weeks",
-    "Naureen nayyar "
+    "Naureen Nayyar"
    ],
    "sources": [
     "luma",
@@ -2803,6 +2665,7 @@
    ],
    "categories": [
     "ai",
+    "games",
     "tech"
    ],
    "alt_url": "https://www.meetup.com/stockholm-mlops-community/events/317353203/"
@@ -3058,8 +2921,7 @@
     "meetup"
    ],
    "categories": [
-    "ai",
-    "tech"
+    "ai"
    ]
   },
   {
@@ -3176,6 +3038,25 @@
     "ai",
     "games",
     "tech"
+   ]
+  },
+  {
+   "id": "meetup-317536704",
+   "name": "Super Smash Ultimate Saturday in Stockholm",
+   "start": "2026-12-12T12:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/tiger-mahjong-games/events/317536704/",
+   "cover": "https://secure.meetupstatic.com/photos/event/8/7/a/e/600_536194734.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Tiger Mahjong & Games"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
    ]
   },
   {
@@ -3513,6 +3394,25 @@
    ]
   },
   {
+   "id": "evt-C2klLgRSvSzSHxa",
+   "name": "Designer Games Night",
+   "start": "2026-12-16T16:00:00.000Z",
+   "end": "2026-12-16T18:30:00.000Z",
+   "url": "https://luma.com/h8cyycpl",
+   "cover": "https://images.lumacdn.com/gallery-images/bo/e5cec21a-fe60-4c18-a82c-d79a4c6bcfbb",
+   "place": "Sergels Torg 3, Stockholm",
+   "online": false,
+   "hosts": [
+    "Laura Wiegand"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "games"
+   ]
+  },
+  {
    "id": "meetup-316781000",
    "name": "Copilot Dev Camp Summit – Winter Edition 2026",
    "start": "2026-12-16T16:00:00.000Z",
@@ -3797,6 +3697,25 @@
    ],
    "categories": [
     "arts"
+   ]
+  },
+  {
+   "id": "evt-hFfwc6BCF7j8HWl",
+   "name": "Executive Breakfast Brief: Datadrivet ledarskap när underlagen beräknas av AI och algoritmer",
+   "start": "2027-01-20T07:00:00.000Z",
+   "end": "2027-01-20T08:00:00.000Z",
+   "url": "https://luma.com/qccikni8",
+   "cover": "https://images.lumacdn.com/uploads/d8/38874c97-f9a3-412d-9081-fb15ef02ee0d.jpg",
+   "place": "Malmskillnadsgatan 36, Stockholm",
+   "online": false,
+   "hosts": [
+    "Simon Strålberg"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "ai"
    ]
   },
   {
