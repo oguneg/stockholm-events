@@ -1,462 +1,6 @@
 {
- "updated": "2026-12-01T22:19:08+00:00",
+ "updated": "2026-12-03T03:30:26+00:00",
  "events": [
-  {
-   "id": "meetup-317103654",
-   "name": "What the Heck Is Fabric IQ?",
-   "start": "2026-12-02T01:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/microsoft-reactor-stockholm/events/317103654/",
-   "cover": "https://secure.meetupstatic.com/photos/event/1/7/4/2/600_537365954.jpeg",
-   "place": "",
-   "online": true,
-   "hosts": [
-    "Microsoft Reactor Stockholm"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai",
-    "tech"
-   ]
-  },
-  {
-   "id": "evt-Uh5XeAcoBBcbHez",
-   "name": "AI Day 2026",
-   "start": "2026-12-02T09:00:00.000Z",
-   "end": "2026-12-02T15:00:00.000Z",
-   "url": "https://luma.com/jsundlo-bjqf",
-   "cover": "https://images.lumacdn.com/uploads/cd/b7c0603a-ed70-4d07-b151-43d43c89d12a.png",
-   "place": "Stockholm",
-   "online": false,
-   "hosts": [
-    "Johannes Sundlo",
-    "Sara Breman",
-    "Anna Bjuremar",
-    "Wilma Andersson"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "ai"
-   ]
-  },
-  {
-   "id": "meetup-317468989",
-   "name": "StableBuild: A Time Machine for Package Registries",
-   "start": "2026-12-02T10:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/kth-software-research-meetup/events/317468989/",
-   "cover": null,
-   "place": "",
-   "online": true,
-   "hosts": [
-    "KTH Software Research Meetup"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai",
-    "tech"
-   ]
-  },
-  {
-   "id": "evt-V1qxZIoM38BvnO0",
-   "name": "Framtid på menyn – AI, idéer & nya perspektiv",
-   "start": "2026-12-02T10:30:00.000Z",
-   "end": "2026-12-02T12:00:00.000Z",
-   "url": "https://luma.com/hgfk6w1j",
-   "cover": "https://images.lumacdn.com/uploads/cs/ea11617b-7f07-4df7-b8e9-7c9fa17f30e2.png",
-   "place": "Mäster Samuelsgatan 42, Stockholm",
-   "online": false,
-   "hosts": [
-    "Parakey AB",
-    "Denice Wijk"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "ai"
-   ]
-  },
-  {
-   "id": "evt-LarCDv9B23XUiOx",
-   "name": "AI in Hardware: Real or Hype?",
-   "start": "2026-12-02T11:00:00.000Z",
-   "end": "2026-12-02T14:00:00.000Z",
-   "url": "https://luma.com/f1fzktv0",
-   "cover": "https://images.lumacdn.com/uploads/fy/f2c4906d-77e7-48dd-b284-6779d666546a.png",
-   "place": "Smedjegatan 25, Nacka",
-   "online": false,
-   "hosts": [
-    "Seyed Mosayeb Alam"
-   ],
-   "sources": [
-    "luma",
-    "meetup"
-   ],
-   "categories": [
-    "ai",
-    "tech"
-   ],
-   "alt_url": "https://www.meetup.com/the_forge/events/317454062/"
-  },
-  {
-   "id": "evt-8uQ7Cb2oOx8kT4s",
-   "name": "Hacka för hunden/Dogathon",
-   "start": "2026-12-02T12:00:00.000Z",
-   "end": "2026-12-02T19:00:00.000Z",
-   "url": "https://luma.com/hx5mt6yt",
-   "cover": "https://images.lumacdn.com/uploads/iu/3b14573c-a791-41dd-b07d-ea4950e4a1cc.png",
-   "place": "Sankt Eriksterrassen, Stockholm",
-   "online": false,
-   "hosts": [
-    "Sveriges Hundföretagare",
-    "Johnny Hundstallet"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317129744",
-   "name": "Replacing Azure Communication Services Without Rebuilding Your Application",
-   "start": "2026-12-02T15:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/microsoft-reactor-stockholm/events/317129744/",
-   "cover": "https://secure.meetupstatic.com/photos/event/7/9/c/f/600_536791183.jpeg",
-   "place": "",
-   "online": true,
-   "hosts": [
-    "Microsoft Reactor Stockholm"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "evt-qUGv2h03rWXmX1F",
-   "name": "Checking the checkers: AI, Evidence and Health Claims (w/ The AI Collective)",
-   "start": "2026-12-02T15:30:00.000Z",
-   "end": "2026-12-02T18:30:00.000Z",
-   "url": "https://luma.com/aic-sw-health-claims-evidence-checking",
-   "cover": "https://images.lumacdn.com/uploads/ng/cf42ab06-2117-4f79-9fdf-2834fad1be44.png",
-   "place": "Stockholm",
-   "online": false,
-   "hosts": [
-    "The AI Collective",
-    "Neelima Misra",
-    "Lola Phoenix"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "ai"
-   ]
-  },
-  {
-   "id": "evt-ki0rGXE1WfwQIHX",
-   "name": "Stockholm Wednesday Afterwork | DJ, Social & Networking",
-   "start": "2026-12-02T15:30:00.000Z",
-   "end": "2026-12-02T20:30:00.000Z",
-   "url": "https://luma.com/9jdjqn3w",
-   "cover": "https://images.lumacdn.com/uploads/um/5f7e801d-c798-4eb5-a975-2498ad370606.jpg",
-   "place": "Guldgränd 8, Stockholm",
-   "online": false,
-   "hosts": [
-    "Björn Karlsson",
-    "Nicole Gabrail"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "evt-sp4hxCjUGFMiq4h",
-   "name": "Dungeons & Data",
-   "start": "2026-12-02T16:00:00.000Z",
-   "end": "2026-12-02T19:00:00.000Z",
-   "url": "https://luma.com/wicfbo4s",
-   "cover": "https://images.lumacdn.com/uploads/em/f5ea5956-a957-4938-bd50-34066169aa26.png",
-   "place": "Stockholm",
-   "online": false,
-   "hosts": [
-    "Nion",
-    "Gustaf at Nion",
-    "Fanny at Nion",
-    "Helena at Nion",
-    "Susanne"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317095171",
-   "name": "Stop Reporting the Plan. Start Planning in Fabric",
-   "start": "2026-12-02T16:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/microsoft-reactor-stockholm/events/317095171/",
-   "cover": null,
-   "place": "",
-   "online": true,
-   "hosts": [
-    "Microsoft Reactor Stockholm"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai",
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-316750455",
-   "name": "Tysk-Svensk fika | Deutsch-Schwedische Fika",
-   "start": "2026-12-02T16:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/intercambio/events/316750455/",
-   "cover": "https://secure.meetupstatic.com/photos/event/2/2/f/d/600_529628957.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Language Exchange - STOCKHOLM"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "evt-USKS2dDAkjtVFvi",
-   "name": "AI CAN CODE. CAN YOU ENGINEER IT?",
-   "start": "2026-12-02T16:30:00.000Z",
-   "end": "2026-12-02T18:00:00.000Z",
-   "url": "https://luma.com/b5tsz0wm",
-   "cover": "https://images.lumacdn.com/uploads/3w/6bd9a1df-2cdd-4750-a1d1-71a28d7b23f7.png",
-   "place": "Teknikringen 1, Stockholm",
-   "online": false,
-   "hosts": [
-    "KTH Developer Society",
-    "Lisa Bäckman"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "ai"
-   ]
-  },
-  {
-   "id": "evt-CYExX4iEQK69pJ7",
-   "name": "From AI Readiness to AI Colleagues: Building, Scaling & Governing AI in Practice",
-   "start": "2026-12-02T16:30:00.000Z",
-   "end": "2026-12-02T19:30:00.000Z",
-   "url": "https://luma.com/dataai-12w2",
-   "cover": "https://images.lumacdn.com/uploads/wq/191e8f9b-d0fc-4968-9815-c81d28388f38.png",
-   "place": "Barnhusgatan 3, Stockholm",
-   "online": false,
-   "hosts": [
-    "Data & AI Stockholm",
-    "Paula Avellana"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "ai"
-   ]
-  },
-  {
-   "id": "meetup-317161213",
-   "name": "Extra Wednesday Riichi in Stockholm @ TigerMahjong",
-   "start": "2026-12-02T16:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-riichi/events/317161213/",
-   "cover": "https://secure.meetupstatic.com/photos/event/9/3/2/2/600_535597666.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Japanese Riichi Mahjong Meetups 🦆 Ankan Club"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "meetup-317398511",
-   "name": "Roller skating class ",
-   "start": "2026-12-02T16:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-roller-skating/events/317398511/",
-   "cover": "https://secure.meetupstatic.com/photos/event/3/9/c/600_535560924.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Inline/Roller Skating"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "gametown-1s8dal5lgd5cpo3bs80cal0va8-20261202",
-   "name": "Game Design Meetup #7 📐",
-   "start": "2026-12-02T16:30:00.000Z",
-   "end": "2026-12-02T20:00:00.000Z",
-   "allDay": false,
-   "url": "https://dataspelsbranschen.confetti.events/game-design-meetup-sthlm-007",
-   "cover": null,
-   "place": "Game Town, Magnus Ladulåsgatan 65",
-   "online": false,
-   "hosts": [],
-   "sources": [
-    "gametown"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "meetup-317586100",
-   "name": "Destiny",
-   "start": "2026-12-02T17:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/psychology-discussion-fika/events/317586100/",
-   "cover": "https://secure.meetupstatic.com/photos/event/7/7/5/e/600_533970558.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Psychology Discussion Fika"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "meetup-317597030",
-   "name": "Simirthi, Self-Remembrance Meditation",
-   "start": "2026-12-02T17:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-life-mastery-meetup-group/events/317597030/",
-   "cover": "https://secure.meetupstatic.com/photos/event/2/c/3/2/600_537131314.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Dhyan Vimal Centre Stockholm Meetup Group"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "meetup-317070712",
-   "name": "スウェ本語！！Swehongo: Japanese Language Social ！",
-   "start": "2026-12-02T17:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/speak-japanese-and-swedish-prata-japanska-och-svenska/events/317070712/",
-   "cover": null,
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Japanese social club Stockholm/Prata japanska i Stockholm!"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317399224",
-   "name": "Stockholm International Toastmasters | Public Speaking & Effective Communication",
-   "start": "2026-12-02T17:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-international-toastmasters/events/317399224/",
-   "cover": "https://secure.meetupstatic.com/photos/event/b/b/6/5/600_529487973.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm International Toastmasters"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai"
-   ]
-  },
-  {
-   "id": "meetup-315880345",
-   "name": "New billing and capacity tools in Microsoft Fabric",
-   "start": "2026-12-02T18:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/microsoft-reactor-stockholm/events/315880345/",
-   "cover": "https://secure.meetupstatic.com/photos/event/d/d/6/f/600_536996687.jpeg",
-   "place": "",
-   "online": true,
-   "hosts": [
-    "Microsoft Reactor Stockholm"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317408113",
-   "name": "(CS)²AI Online: Cyber-Informed Engineering (CIE):  Bridging the OT Divide",
-   "start": "2026-12-02T18:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-cyber-security-for-control-systems/events/317408113/",
-   "cover": "https://secure.meetupstatic.com/photos/event/4/7/f/c/600_537198428.jpeg",
-   "place": "",
-   "online": true,
-   "hosts": [
-    "Stockholm Cyber Security for Control Systems"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
   {
    "id": "evt-yS4rbqeEo9t7q1u",
    "name": "Climate Coffee - Stockholm",
@@ -491,25 +35,6 @@
     "Vivien Osze",
     "Varga Márton",
     "Spark Institute by Attrecto"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "ai"
-   ]
-  },
-  {
-   "id": "evt-Nsc4rFOQg7LLUlF",
-   "name": "Lunch&learn: Work smarter. Stay resilient. Scale AI",
-   "start": "2026-12-03T10:30:00.000Z",
-   "end": "2026-12-03T14:00:00.000Z",
-   "url": "https://luma.com/s5i7vda4",
-   "cover": "https://images.lumacdn.com/uploads/dr/b07c6a44-fed7-41cd-92ff-bb03a2827fdf.png",
-   "place": "Katarinavägen 15, Stockholm",
-   "online": false,
-   "hosts": [
-    "Mia Pääsuke"
    ],
    "sources": [
     "luma"
@@ -739,25 +264,6 @@
    ]
   },
   {
-   "id": "meetup-316402985",
-   "name": "Kong x Vivicta Meetup: Building on Kong in Stockholm",
-   "start": "2026-12-03T17:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/kong-stockholm/events/316402985/",
-   "cover": "https://secure.meetupstatic.com/photos/event/d/2/b/6/600_535973942.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Kong/STOCKHOLM"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
    "id": "meetup-317593139",
    "name": "How to use Grafana Assistant to solve a murder mystery",
    "start": "2026-12-03T18:00:00.000Z",
@@ -835,6 +341,25 @@
    ]
   },
   {
+   "id": "meetup-317524228",
+   "name": "Shostakovich Cello concerto 1 and Schumann symphony 2 at Konserthuset",
+   "start": "2026-12-03T18:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-classical-music-concerts/events/317524228/",
+   "cover": null,
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Classical Music Concerts"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
    "id": "meetup-317353178",
    "name": "Paid By Monday: Build a Side Hustle with AI in One Weekend ",
    "start": "2026-12-03T23:00:00.000Z",
@@ -864,6 +389,28 @@
    "online": false,
    "hosts": [
     "UU AI Society"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "ai"
+   ]
+  },
+  {
+   "id": "evt-bgZm34v94zfSHx2",
+   "name": "Lunch Lecture with KTH AI Society x BCG X",
+   "start": "2026-12-04T10:30:00.000Z",
+   "end": "2026-12-04T13:00:00.000Z",
+   "url": "https://luma.com/8a35g3xf",
+   "cover": "https://images.lumacdn.com/uploads/s4/7975cd90-5829-4f51-ad18-0af14e59fd2e.png",
+   "place": "Stockholm",
+   "online": false,
+   "hosts": [
+    "Omer Amir",
+    "Kevin Hamed",
+    "Delfina Rossi",
+    "Liyan Mulla Ismail"
    ],
    "sources": [
     "luma"
@@ -928,7 +475,8 @@
     "meetup"
    ],
    "categories": [
-    "ai"
+    "ai",
+    "tech"
    ],
    "alt_url": "https://www.meetup.com/stockholm-gen/events/317565935/"
   },
@@ -1011,6 +559,25 @@
    ]
   },
   {
+   "id": "meetup-317598891",
+   "name": "[UPDATED] Queer Board Game Night @ Alphaspel",
+   "start": "2026-12-04T17:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/outinsthlm/events/317598891/",
+   "cover": "https://secure.meetupstatic.com/photos/event/9/7/6/1/600_536558753.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "🏳️‍🌈  Out In: STHLM - The Queer Social Club of Stockholm"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
+   ]
+  },
+  {
    "id": "evt-X8q3JLizArTMSHL",
    "name": "AI Sales Hackathon Stockholm",
    "start": "2026-12-05T08:00:00.000Z",
@@ -1025,6 +592,25 @@
    ],
    "sources": [
     "luma"
+   ],
+   "categories": [
+    "ai"
+   ]
+  },
+  {
+   "id": "meetup-317640151",
+   "name": "Flemingsberg Badminton Intermediate(Singles & Doubles)",
+   "start": "2026-12-05T08:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/flemingsberg-badminton-intermediate/events/317640151/",
+   "cover": "https://secure.meetupstatic.com/photos/event/e/8/7/3/600_507899507.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Södra  Sports group"
+   ],
+   "sources": [
+    "meetup"
    ],
    "categories": [
     "ai"
@@ -1136,25 +722,6 @@
    ],
    "categories": [
     "ai"
-   ]
-  },
-  {
-   "id": "meetup-316893168",
-   "name": "Julbord @La Botanica, Måll of Scandinavia",
-   "start": "2026-12-05T11:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/dinner_buddies/events/316893168/",
-   "cover": null,
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Dinner Buddies"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
    ]
   },
   {
@@ -1450,25 +1017,6 @@
    ]
   },
   {
-   "id": "meetup-317452904",
-   "name": "Extra Sunday Riichi in Stockholm @ TigerMahjong",
-   "start": "2026-12-06T14:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-riichi/events/317452904/",
-   "cover": "https://secure.meetupstatic.com/photos/event/9/3/2/2/600_535597666.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Japanese Riichi Mahjong Meetups 🦆 Ankan Club"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
    "id": "evt-h4MamCEksltIibE",
    "name": "Dec 6 - ATTVARA Talks",
    "start": "2026-12-06T15:00:00.000Z",
@@ -1743,6 +1291,25 @@
    ]
   },
   {
+   "id": "meetup-317669224",
+   "name": "AW Coding with Tjamigo @ Embassy House",
+   "start": "2026-12-08T17:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/afterwork-coding/events/317669224/",
+   "cover": "https://secure.meetupstatic.com/photos/event/6/4/f/3/600_536965843.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Afterwork Coding"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
    "id": "meetup-317657078",
    "name": "How to Fund Your AI Startup: Ask an Investor Anything",
    "start": "2026-12-08T17:00:00.000Z",
@@ -1840,6 +1407,25 @@
    ]
   },
   {
+   "id": "meetup-317393616",
+   "name": "From Zero to Your First AI-Generated GTM Setup: AI 101 || FREE Training",
+   "start": "2026-12-09T10:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/analytics-pioneers-stockholm/events/317393616/",
+   "cover": "https://secure.meetupstatic.com/photos/event/9/e/b/0/600_537100624.jpeg",
+   "place": "",
+   "online": true,
+   "hosts": [
+    "Analytics Pioneers Stockholm"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai"
+   ]
+  },
+  {
    "id": "meetup-316484442",
    "name": "From API Platform to AI Gateway, Deep Dive",
    "start": "2026-12-09T15:00:00.000Z",
@@ -1916,6 +1502,7 @@
     "meetup"
    ],
    "categories": [
+    "games",
     "tech"
    ]
   },
@@ -1981,6 +1568,25 @@
    ]
   },
   {
+   "id": "meetup-317500776",
+   "name": "Roller skating class ",
+   "start": "2026-12-09T16:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-roller-skating/events/317500776/",
+   "cover": "https://secure.meetupstatic.com/photos/event/3/9/c/600_535560924.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Inline/Roller Skating"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
    "id": "evt-6lRhFZnKT38sNGu",
    "name": "AI Safety Holiday Mingle",
    "start": "2026-12-09T17:00:00.000Z",
@@ -2019,7 +1625,27 @@
     "meetup"
    ],
    "categories": [
+    "ai",
     "games",
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317070713",
+   "name": "スウェ本語！！Swehongo: Japanese Language Social ！",
+   "start": "2026-12-09T17:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/speak-japanese-and-swedish-prata-japanska-och-svenska/events/317070713/",
+   "cover": null,
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Japanese social club Stockholm/Prata japanska i Stockholm!"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
     "tech"
    ]
   },
@@ -2199,6 +1825,25 @@
    ]
   },
   {
+   "id": "evt-PNKdtd4eQnMsfmX",
+   "name": "Feminvest Partner Glögg & Art at HAS",
+   "start": "2026-12-10T12:00:00.000Z",
+   "end": "2026-12-10T14:30:00.000Z",
+   "url": "https://luma.com/jvktnpzd",
+   "cover": "https://images.lumacdn.com/uploads/1g/dc39ed16-1e50-48c3-815d-8c3651d25292.jpg",
+   "place": "Torsplan 12, Stockholm",
+   "online": false,
+   "hosts": [
+    "Feminvest Community"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "arts"
+   ]
+  },
+  {
    "id": "evt-BzgAy0n756Xng5H",
    "name": "Curious Becoming",
    "start": "2026-12-10T14:00:00.000Z",
@@ -2215,26 +1860,6 @@
    ],
    "categories": [
     "ai"
-   ]
-  },
-  {
-   "id": "evt-Qosy6aDGMi6rJ6q",
-   "name": "Julmingel med H&ART kulturinkubator",
-   "start": "2026-12-10T14:00:00.000Z",
-   "end": "2026-12-10T16:00:00.000Z",
-   "url": "https://luma.com/d2lymnt3",
-   "cover": "https://images.lumacdn.com/gallery-images/image-gen/christmas/tape-drawing-iced-gingerbread-hearts-hanging-at-a-market-stall.png",
-   "place": "Sodertorn University, Alfred Nobels allé 5, Huddinge",
-   "online": false,
-   "hosts": [
-    "H&ART Incubator",
-    "Innovation Station"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "arts"
    ]
   },
   {
@@ -2461,7 +2086,7 @@
    "start": "2026-12-10T17:00:00.000Z",
    "end": null,
    "url": "https://www.meetup.com/stockholm-ai-machine-learning-and-computer-vision-meetup/events/316757869/",
-   "cover": "https://secure.meetupstatic.com/photos/event/2/8/9/9/600_536590393.jpeg",
+   "cover": "https://secure.meetupstatic.com/photos/event/9/5/a/a/600_537398314.jpeg",
    "place": "",
    "online": true,
    "hosts": [
@@ -3081,7 +2706,6 @@
     "Alva Erlandsson",
     "Stephan van Calker",
     "Klas Bratteby",
-    "Sofia Busck",
     "Jonas Laeben",
     "Kajsa Lundborg"
    ],
@@ -3127,7 +2751,8 @@
     "meetup"
    ],
    "categories": [
-    "ai"
+    "ai",
+    "tech"
    ]
   },
   {
@@ -3148,6 +2773,25 @@
    ],
    "categories": [
     "food"
+   ]
+  },
+  {
+   "id": "meetup-317632009",
+   "name": "Mentorship, UX & Surveys (Grafana ❤️‍🔥 OpenTelemetry Community Call #12)",
+   "start": "2026-12-16T10:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/grafana-friends-virtual-meetup-group/events/317632009/",
+   "cover": "https://secure.meetupstatic.com/photos/event/d/2/f/2/600_537354002.jpeg",
+   "place": "",
+   "online": true,
+   "hosts": [
+    "Grafana & Friends Virtual Meetup Group"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
    ]
   },
   {
@@ -3225,6 +2869,25 @@
    ],
    "categories": [
     "tech"
+   ]
+  },
+  {
+   "id": "meetup-317595245",
+   "name": "Extra Wednesday Riichi in Stockholm @ TigerMahjong",
+   "start": "2026-12-16T16:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-riichi/events/317595245/",
+   "cover": "https://secure.meetupstatic.com/photos/event/9/3/2/2/600_535597666.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Japanese Riichi Mahjong Meetups 🦆 Ankan Club"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
    ]
   },
   {
@@ -3326,6 +2989,26 @@
    ]
   },
   {
+   "id": "meetup-317656747",
+   "name": "Curious how AI can help your job search?",
+   "start": "2026-12-17T15:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/connecting-jobs-sweden/events/317656747/",
+   "cover": "https://secure.meetupstatic.com/photos/event/5/2/a/3/600_537381155.jpeg",
+   "place": "",
+   "online": true,
+   "hosts": [
+    "Connecting Jobs - Events for Newcomers in Sweden"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai",
+    "tech"
+   ]
+  },
+  {
    "id": "evt-ijU7H9BSGrLOL6T",
    "name": "AI & education meet-up - Stockholm",
    "start": "2026-12-17T16:30:00.000Z",
@@ -3399,6 +3082,44 @@
    "categories": [
     "ai",
     "games"
+   ]
+  },
+  {
+   "id": "meetup-317640860",
+   "name": "2 Hours to Freedom: Build Your Personal Brand with AI",
+   "start": "2026-12-17T22:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/startup-guidance/events/317640860/",
+   "cover": null,
+   "place": "",
+   "online": true,
+   "hosts": [
+    "Swedish Startup Launchpad"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
+   "id": "evt-VjZI7MXpfZYisjv",
+   "name": "Build Your Best Year - Stockholm",
+   "start": "2026-12-18T16:30:00.000Z",
+   "end": "2026-12-18T19:30:00.000Z",
+   "url": "https://luma.com/1g2dpykh",
+   "cover": "https://images.lumacdn.com/uploads/sj/bceb97ae-db11-49d0-828d-890f0639fd5b.jpg",
+   "place": "Lidingö",
+   "online": false,
+   "hosts": [
+    "Shichen （Lu） Liu"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "tech"
    ]
   },
   {
@@ -3495,6 +3216,28 @@
    ],
    "categories": [
     "arts"
+   ]
+  },
+  {
+   "id": "evt-3PxLPqKyQahHuFt",
+   "name": "Enterprise 5.0: Book Launch with Anna Felländer & Anik Bose",
+   "start": "2027-01-18T15:00:00.000Z",
+   "end": "2027-01-18T17:00:00.000Z",
+   "url": "https://luma.com/epicenter-nino",
+   "cover": "https://images.lumacdn.com/uploads/i2/2004316e-44ad-41d5-886b-90ffd0f7651b.jpg",
+   "place": "Malmskillnadsgatan 44A, Stockholm",
+   "online": false,
+   "hosts": [
+    "Matilda Muhr Göransson",
+    "Anna Felländer"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "ai",
+    "arts",
+    "books"
    ]
   },
   {
@@ -3619,6 +3362,25 @@
    ],
    "categories": [
     "ai"
+   ]
+  },
+  {
+   "id": "evt-JCJA9qw4Q0SU01p",
+   "name": "Sting Demo Day",
+   "start": "2027-02-02T09:00:00.000Z",
+   "end": "2027-02-02T12:30:00.000Z",
+   "url": "https://luma.com/u3018e4k",
+   "cover": "https://images.lumacdn.com/uploads/qv/a6d95150-1b43-4b33-b3d6-d5228c7ac902.png",
+   "place": "under the fountain, Sergels Torg, Stockholm",
+   "online": false,
+   "hosts": [
+    "Mia de Bésche"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "tech"
    ]
   },
   {
