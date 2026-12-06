@@ -1,260 +1,6 @@
 {
- "updated": "2026-12-05T13:00:12+00:00",
+ "updated": "2026-12-06T12:56:58+00:00",
  "events": [
-  {
-   "id": "evt-X8q3JLizArTMSHL",
-   "name": "AI Sales Hackathon Stockholm",
-   "start": "2026-12-05T08:00:00.000Z",
-   "end": "2026-12-05T16:00:00.000Z",
-   "url": "https://luma.com/glbtr3yz",
-   "cover": "https://images.lumacdn.com/uploads/os/f7b3b4b2-8907-4e4b-83ee-a4e9165052cd.png",
-   "place": "A, Östermalmsgatan 26A, Stockholm",
-   "online": false,
-   "hosts": [
-    "Capable",
-    "Adam Fakirni"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "ai"
-   ]
-  },
-  {
-   "id": "evt-67GzQAbYqAenNVo",
-   "name": "Hack4good Stockholm",
-   "start": "2026-12-05T08:30:00.000Z",
-   "end": "2026-12-05T15:30:00.000Z",
-   "url": "https://luma.com/n8n-0b2j",
-   "cover": "https://images.lumacdn.com/uploads/uk/8a75ba78-ce38-4802-a498-dfef4403bf7c.png",
-   "place": "Odengatan 81, Stockholm",
-   "online": false,
-   "hosts": [
-    "n8n",
-    "Orjiugo Prince Victor",
-    "Mikael Wallstedt",
-    "Stockholm AI"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "ai"
-   ]
-  },
-  {
-   "id": "meetup-317626698",
-   "name": "Founders Running Club :: Stockholm",
-   "start": "2026-12-05T09:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/founders-running-club-stockholm/events/317626698/",
-   "cover": null,
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Founders Running Club :: Stockholm"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "evt-pFxcs3GQ9KnvdZL",
-   "name": "A Happy Woman Brunch",
-   "start": "2026-12-05T10:30:00.000Z",
-   "end": "2026-12-05T13:30:00.000Z",
-   "url": "https://luma.com/q52w2wn6",
-   "cover": "https://images.lumacdn.com/uploads/n0/d8d99530-2b14-4a32-8aff-f2dbd6a04e15.png",
-   "place": "Rålambshovsleden 50, Stockholm",
-   "online": false,
-   "hosts": [
-    "Erika Tapper"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "wellness"
-   ]
-  },
-  {
-   "id": "evt-GZXkQa2glEEVuvx",
-   "name": "PauseAI Demonstration",
-   "start": "2026-12-05T11:00:00.000Z",
-   "end": "2026-12-05T14:00:00.000Z",
-   "url": "https://luma.com/39ydlykg",
-   "cover": "https://images.lumacdn.com/uploads/aw/9a5cfa11-3513-48d8-bf42-bc42769af410.png",
-   "place": "Medborgarplatsen, Stockholm",
-   "online": false,
-   "hosts": [
-    "Carl Stylin"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "ai"
-   ]
-  },
-  {
-   "id": "evt-czNr7kZ9lZbzi65",
-   "name": "Christmas Fika at Watoto Arts – Confirm Your Place",
-   "start": "2026-12-05T13:00:00.000Z",
-   "end": "2026-12-05T15:00:00.000Z",
-   "url": "https://luma.com/nugmn254",
-   "cover": "https://images.lumacdn.com/uploads/g4/6dc8de75-31eb-4439-bc86-0176b4e48ae1.jpg",
-   "place": "Honnörsgatan 2, Solna",
-   "online": false,
-   "hosts": [
-    "Fatma Guettou"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "food"
-   ]
-  },
-  {
-   "id": "meetup-317597201",
-   "name": "Board Game Hangout: Bonus Round",
-   "start": "2026-12-05T13:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-board-games-new-friends/events/317597201/",
-   "cover": "https://secure.meetupstatic.com/photos/event/6/5/2/8/600_534565896.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Board Games & New Friends"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "meetup-316739515",
-   "name": "Intercambio sueco español/Utbyte svenska spanska",
-   "start": "2026-12-05T13:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/los-suecanoles/events/316739515/",
-   "cover": "https://secure.meetupstatic.com/photos/event/a/a/b/d/600_498943709.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Los Suecañoles for Swedish/Spanish Language Exchange"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "meetup-317662808",
-   "name": "Tensta Spelar Board Game Afternoon",
-   "start": "2026-12-05T14:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/tensta-spelar-board-game-club/events/317662808/",
-   "cover": null,
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Tensta Spelar Board Game Club"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "meetup-317631197",
-   "name": "Nobel Week Lights",
-   "start": "2026-12-05T16:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-meetup-group/events/317631197/",
-   "cover": "https://secure.meetupstatic.com/photos/event/c/e/6/2/600_537352834.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Yalla Connect - Meet & Mingle for Muslims in Sweden"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "evt-rJrTG0BCjovomw7",
-   "name": "SBK 10AM - Open house",
-   "start": "2026-12-06T09:00:00.000Z",
-   "end": "2026-12-06T10:00:00.000Z",
-   "url": "https://luma.com/avt7bfzc",
-   "cover": "https://images.lumacdn.com/gallery-images/tx/1eac45da-ae3a-476a-bdae-612759f1ae36",
-   "place": "Örsvängen 10, Sundbyberg",
-   "online": false,
-   "hosts": [
-    "Nikhil Shikarkhane"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "family",
-    "fitness"
-   ]
-  },
-  {
-   "id": "evt-rKRkEqMQtTbQ3g0",
-   "name": "SBK 11AM - Open house",
-   "start": "2026-12-06T10:00:00.000Z",
-   "end": "2026-12-06T11:00:00.000Z",
-   "url": "https://luma.com/pyod6lmk",
-   "cover": "https://images.lumacdn.com/gallery-images/tx/1eac45da-ae3a-476a-bdae-612759f1ae36",
-   "place": "Örsvängen 10, Sundbyberg",
-   "online": false,
-   "hosts": [
-    "Nikhil Shikarkhane"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "family",
-    "fitness"
-   ]
-  },
-  {
-   "id": "evt-v5EGGhkS6YbhNLx",
-   "name": "SBK 12 PM - Open house",
-   "start": "2026-12-06T11:00:00.000Z",
-   "end": "2026-12-06T12:00:00.000Z",
-   "url": "https://luma.com/23l8i69v",
-   "cover": "https://images.lumacdn.com/gallery-images/tx/1eac45da-ae3a-476a-bdae-612759f1ae36",
-   "place": "Örsvängen 10, Sundbyberg",
-   "online": false,
-   "hosts": [
-    "Nikhil Shikarkhane"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "family",
-    "fitness"
-   ]
-  },
   {
    "id": "meetup-317117711",
    "name": "Pride on the Clocktower",
@@ -276,24 +22,26 @@
    ]
   },
   {
-   "id": "meetup-317338769",
+   "id": "evt-kjKtD0ggxKHcbBe",
    "name": "Creativity & Computation ; hi-5.cc - e9",
    "start": "2026-12-06T11:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/creativity-computation-hi-5-cc/events/317338769/",
-   "cover": "https://secure.meetupstatic.com/photos/event/2/1/e/1/600_536408673.jpeg",
-   "place": "",
+   "end": "2026-12-06T13:30:00.000Z",
+   "url": "https://luma.com/ral7pspc",
+   "cover": "https://images.lumacdn.com/uploads/xj/a43f1eac-8be6-4513-a91a-cbb25a9e351d.jpg",
+   "place": "Sergels Torg, Stockholm",
    "online": false,
    "hosts": [
-    "Creativity & Computation - hi-5.cc"
+    "hi-5 cc"
    ],
    "sources": [
+    "luma",
     "meetup"
    ],
    "categories": [
-    "games",
-    "tech"
-   ]
+    "tech",
+    "games"
+   ],
+   "alt_url": "https://www.meetup.com/creativity-computation-hi-5-cc/events/317338769/"
   },
   {
    "id": "evt-bStObveNY6Q28XS",
@@ -723,25 +471,6 @@
    ]
   },
   {
-   "id": "meetup-317657078",
-   "name": "How to Fund Your AI Startup: Ask an Investor Anything",
-   "start": "2026-12-08T17:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-startup-founder-101/events/317657078/",
-   "cover": "https://secure.meetupstatic.com/photos/event/5/7/0/f/600_537382287.jpeg",
-   "place": "",
-   "online": true,
-   "hosts": [
-    "Stockholm Startup Founder 101"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
    "id": "meetup-317415441",
    "name": "Talk to EUDI Wallets Without Reading 1,400 Pages of Specs",
    "start": "2026-12-08T17:00:00.000Z",
@@ -752,6 +481,25 @@
    "online": true,
    "hosts": [
     "LFDT Sweden"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317657078",
+   "name": "How to Fund Your AI Startup: Ask an Investor Anything",
+   "start": "2026-12-08T17:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-startup-founder-101/events/317657078/",
+   "cover": "https://secure.meetupstatic.com/photos/event/5/7/0/f/600_537382287.jpeg",
+   "place": "",
+   "online": true,
+   "hosts": [
+    "Stockholm Startup Founder 101"
    ],
    "sources": [
     "meetup"
@@ -1685,7 +1433,8 @@
     "meetup"
    ],
    "categories": [
-    "ai"
+    "ai",
+    "games"
    ]
   },
   {
@@ -1765,25 +1514,6 @@
    ]
   },
   {
-   "id": "meetup-317586131",
-   "name": "Dating Pitch Club Stockholm | Vänner pitchar sina singelvänner live | 185 kr",
-   "start": "2026-12-11T16:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/dating-pitch-club-stockholm-40/events/317586131/",
-   "cover": "https://secure.meetupstatic.com/photos/event/1/4/c/9/600_537305321.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Dating Pitch Club Stockholm – Real Life Dating Events"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai"
-   ]
-  },
-  {
    "id": "evt-oXwkIv5kuzycq21",
    "name": "Art Exhibition | Mina Dastanian",
    "start": "2026-12-11T17:00:00.000Z",
@@ -1800,6 +1530,25 @@
    ],
    "categories": [
     "arts"
+   ]
+  },
+  {
+   "id": "meetup-317527761",
+   "name": "Friday Night Magic",
+   "start": "2026-12-11T17:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/gaming-events-at-dragons-lair-stockholm/events/317527761/",
+   "cover": "https://secure.meetupstatic.com/photos/event/4/8/4/8/600_509238504.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Gaming events at Dragon's Lair - Stockholm"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
    ]
   },
   {
@@ -1915,12 +1664,15 @@
     "Xiaoxiao"
    ],
    "sources": [
-    "luma"
+    "luma",
+    "meetup"
    ],
    "categories": [
     "fitness",
-    "running"
-   ]
+    "running",
+    "tech"
+   ],
+   "alt_url": "https://www.meetup.com/founders-running-club-stockholm/events/317722055/"
   },
   {
    "id": "meetup-317569389",
@@ -2060,6 +1812,25 @@
    ],
    "categories": [
     "arts"
+   ]
+  },
+  {
+   "id": "meetup-316739516",
+   "name": "Intercambio sueco español/Utbyte svenska spanska",
+   "start": "2026-12-12T13:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/los-suecanoles/events/316739516/",
+   "cover": "https://secure.meetupstatic.com/photos/event/a/a/b/d/600_498943709.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Los Suecañoles for Swedish/Spanish Language Exchange"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
    ]
   },
   {
@@ -2632,6 +2403,7 @@
     "meetup"
    ],
    "categories": [
+    "games",
     "tech"
    ]
   },
@@ -2983,24 +2755,26 @@
    ]
   },
   {
-   "id": "meetup-317702442",
+   "id": "evt-bi6YNjKu80gD0w7",
    "name": "Creativity & Computation ; hi-5.cc - e10",
    "start": "2026-12-19T11:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/creativity-computation-hi-5-cc/events/317702442/",
-   "cover": "https://secure.meetupstatic.com/photos/event/2/1/e/1/600_536408673.jpeg",
-   "place": "",
+   "end": "2026-12-19T13:30:00.000Z",
+   "url": "https://luma.com/yf0l5b38",
+   "cover": "https://images.lumacdn.com/uploads/4t/fcdb5c2d-d155-42b4-b8a9-08887e7bc429.png",
+   "place": "Sergels Torg, Stockholm",
    "online": false,
    "hosts": [
-    "Creativity & Computation - hi-5.cc"
+    "hi-5 cc"
    ],
    "sources": [
+    "luma",
     "meetup"
    ],
    "categories": [
-    "games",
-    "tech"
-   ]
+    "tech",
+    "games"
+   ],
+   "alt_url": "https://www.meetup.com/creativity-computation-hi-5-cc/events/317702442/"
   },
   {
    "id": "evt-IKDwUJaH7e85h4m",
@@ -3090,6 +2864,25 @@
    "online": false,
    "hosts": [
     "Practical Psychology Stockholm"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai"
+   ]
+  },
+  {
+   "id": "meetup-317713770",
+   "name": "Stockholm Interactive Matchmaking for Like-Minded Locals",
+   "start": "2026-12-20T18:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/friday-night-data-nerds-social-club/events/317713770/",
+   "cover": "https://secure.meetupstatic.com/photos/event/3/2/d/4/600_537433012.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Friday Night Data Nerds Social Club"
    ],
    "sources": [
     "meetup"
@@ -3211,6 +3004,26 @@
    "online": false,
    "hosts": [
     "Simon Strålberg"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "ai"
+   ]
+  },
+  {
+   "id": "evt-6D3pwCVDyZ3QOMj",
+   "name": "Workshop: Trust, but test your AI agent in n8n",
+   "start": "2027-01-20T16:30:00.000Z",
+   "end": "2027-01-20T19:30:00.000Z",
+   "url": "https://luma.com/n8n-pof1",
+   "cover": "https://images.lumacdn.com/api-uploads/rw/b7605734-699f-4f44-b7ae-3a6c66fa7aa8.png",
+   "place": "Odengatan 81, Stockholm",
+   "online": false,
+   "hosts": [
+    "n8n",
+    "Mikael Wallstedt"
    ],
    "sources": [
     "luma"
