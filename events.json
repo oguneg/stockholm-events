@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:32:54+00:00",
+ "updated": "2026-12-12T19:20:45+00:00",
  "events": [
   {
    "id": "evt-d5u9MoAyfrw5sfF",
@@ -21,32 +21,23 @@
    ]
   },
   {
-   "id": "evt-nvLpcXQjqnL21Ut",
+   "id": "meetup-317722055",
    "name": "Founders Running Club :: Stockholm",
    "start": "2026-12-12T09:00:00.000Z",
-   "end": "2026-12-12T10:30:00.000Z",
-   "url": "https://luma.com/jfrsz3b6",
-   "cover": "https://images.lumacdn.com/event-covers/ff/069227f2-e6c4-4cc2-bcb2-fef1c17e4bc3",
-   "place": "Stockholm",
+   "end": null,
+   "url": "https://www.meetup.com/founders-running-club-stockholm/events/317722055/",
+   "cover": null,
+   "place": "",
    "online": false,
    "hosts": [
-    "Founders Running Club",
-    "Gina Azaric",
-    "Marie-Louise Dahl",
-    "Lydia Faager Endrell",
-    "Simon Sund",
-    "Xiaoxiao"
+    "Founders Running Club :: Stockholm"
    ],
    "sources": [
-    "luma",
     "meetup"
    ],
    "categories": [
-    "fitness",
-    "running",
     "tech"
-   ],
-   "alt_url": "https://www.meetup.com/founders-running-club-stockholm/events/317722055/"
+   ]
   },
   {
    "id": "meetup-317569389",
@@ -67,25 +58,6 @@
     "ai",
     "games",
     "tech"
-   ]
-  },
-  {
-   "id": "meetup-317536704",
-   "name": "Super Smash Ultimate Saturday in Stockholm",
-   "start": "2026-12-12T12:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/tiger-mahjong-games/events/317536704/",
-   "cover": "https://secure.meetupstatic.com/photos/event/8/7/a/e/600_536194734.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Tiger Mahjong & Games"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
    ]
   },
   {
@@ -148,48 +120,6 @@
    ]
   },
   {
-   "id": "evt-EdlFD4EylwQD2dO",
-   "name": "Stockholm AI Showcase",
-   "start": "2026-12-12T13:00:00.000Z",
-   "end": "2026-12-12T17:00:00.000Z",
-   "url": "https://luma.com/openai-stockholm-ai-showcase",
-   "cover": "https://images.lumacdn.com/uploads/gb/96427a27-3a79-49d9-acef-e405e72082e7.png",
-   "place": "Stockholm",
-   "online": false,
-   "hosts": [
-    "Juhana Peltomaa",
-    "Philip Andersson",
-    "Oliver Molander",
-    "Creandum",
-    "Founders House"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "ai"
-   ]
-  },
-  {
-   "id": "evt-ZpgGb2r3Bvgl3P8",
-   "name": "IXDF Field Trip: Julverket Art Market",
-   "start": "2026-12-12T13:00:00.000Z",
-   "end": "2026-12-12T16:00:00.000Z",
-   "url": "https://luma.com/y1bu8zwd",
-   "cover": "https://images.lumacdn.com/gallery-images/image-gen/christmas/naive-print-editorial-christmas-market-square-with-a-towering-tr.png",
-   "place": "Hallvägen 5, Johanneshov",
-   "online": false,
-   "hosts": [
-    "Laura Wiegand"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "arts"
-   ]
-  },
-  {
    "id": "meetup-316739516",
    "name": "Intercambio sueco español/Utbyte svenska spanska",
    "start": "2026-12-12T13:00:00.000Z",
@@ -228,25 +158,6 @@
    ]
   },
   {
-   "id": "evt-y0E2Qx3KvP3LyeQ",
-   "name": "Passing and Departing",
-   "start": "2026-12-12T16:00:00.000Z",
-   "end": "2026-12-12T18:00:00.000Z",
-   "url": "https://luma.com/kvqgze0r",
-   "cover": "https://images.lumacdn.com/uploads/wt/c5f19fbc-51c6-4c44-9198-57549dbfbbee.jpg",
-   "place": "Rödabergsgatan 11, Stockholm",
-   "online": false,
-   "hosts": [
-    "Pooyeh Mobini"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "arts"
-   ]
-  },
-  {
    "id": "meetup-316185870",
    "name": "Chisel Studios Sip & Paint ",
    "start": "2026-12-12T17:30:00.000Z",
@@ -266,22 +177,22 @@
    ]
   },
   {
-   "id": "meetup-317542379",
-   "name": "Pub Crawl + Games + Clubbing (Meet New People!)",
+   "id": "evt-y71Mf1KMdOj8jlg",
+   "name": "KAPELL - Chapter 2",
    "start": "2026-12-12T20:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-pub-crawl/events/317542379/",
-   "cover": "https://secure.meetupstatic.com/photos/event/1/4/1/7/600_536405143.jpeg",
-   "place": "",
+   "end": "2026-12-13T00:00:00.000Z",
+   "url": "https://luma.com/0stqg48u",
+   "cover": "https://images.lumacdn.com/uploads/3p/a0e25f3f-426d-4631-b553-4b195b14a3c7.png",
+   "place": "Lövholmsbrinken 1, Stockholm",
    "online": false,
    "hosts": [
-    "Stockholm Nightlife"
+    "KAPELL"
    ],
    "sources": [
-    "meetup"
+    "luma"
    ],
    "categories": [
-    "tech"
+    "arts"
    ]
   },
   {
@@ -396,6 +307,7 @@
     "meetup"
    ],
    "categories": [
+    "ai",
     "games"
    ]
   },
@@ -434,6 +346,7 @@
     "meetup"
    ],
    "categories": [
+    "ai",
     "games"
    ]
   },
@@ -936,25 +849,6 @@
    ]
   },
   {
-   "id": "meetup-317437347",
-   "name": " How to Build Your Personal Brand with AI in 2027",
-   "start": "2026-12-15T23:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/startup-guidance/events/317437347/",
-   "cover": null,
-   "place": "",
-   "online": true,
-   "hosts": [
-    "Swedish Startup Launchpad"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
    "id": "evt-s3ApiLbWdS1UxaH",
    "name": "Jullunch",
    "start": "2026-12-16T09:00:00.000Z",
@@ -1109,6 +1003,25 @@
    ],
    "categories": [
     "arts"
+   ]
+  },
+  {
+   "id": "meetup-317190057",
+   "name": "AW Dec. 16 @ Bar Replik kl. 17-19 🍻",
+   "start": "2026-12-16T16:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/outinsthlm/events/317190057/",
+   "cover": "https://secure.meetupstatic.com/photos/event/d/f/e/b/600_531477323.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "🏳️‍🌈  Out In: STHLM - The Queer Social Club of Stockholm"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai"
    ]
   },
   {
@@ -1340,7 +1253,27 @@
     "meetup"
    ],
    "categories": [
+    "ai",
     "games"
+   ]
+  },
+  {
+   "id": "meetup-317798654",
+   "name": "Wednesday 2h intermediate badminton @Enskede Rakethall",
+   "start": "2026-12-16T18:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/sthlm-sports-outdoors/events/317798654/",
+   "cover": "https://secure.meetupstatic.com/photos/event/8/7/9/3/600_452974707.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Sports & Outdoors"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai"
    ]
   },
   {
@@ -1699,7 +1632,7 @@
    "start": "2026-12-18T01:00:00.000Z",
    "end": null,
    "url": "https://www.meetup.com/microsoft-reactor-stockholm/events/317104193/",
-   "cover": "https://secure.meetupstatic.com/photos/event/2/d/6/1/600_537371617.jpeg",
+   "cover": "https://secure.meetupstatic.com/photos/event/c/1/9/b/600_537529563.jpeg",
    "place": "",
    "online": true,
    "hosts": [
@@ -1805,6 +1738,25 @@
    ],
    "categories": [
     "games"
+   ]
+  },
+  {
+   "id": "meetup-317798613",
+   "name": "TGIF 2h intermediate badminton @Enskede Rakethall",
+   "start": "2026-12-18T17:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/sthlm-sports-outdoors/events/317798613/",
+   "cover": "https://secure.meetupstatic.com/photos/event/8/7/9/3/600_452974707.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Sports & Outdoors"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai"
    ]
   },
   {
@@ -1966,6 +1918,25 @@
    ]
   },
   {
+   "id": "meetup-317361104",
+   "name": "Fear Management",
+   "start": "2026-12-20T15:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/practical-psychology-club/events/317361104/",
+   "cover": "https://secure.meetupstatic.com/photos/event/1/3/9/a/600_537005018.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Practical Psychology Stockholm"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai"
+   ]
+  },
+  {
    "id": "meetup-317643137",
    "name": "How to Strategize and Execute Your Job Search with AI in One Hour",
    "start": "2026-12-21T23:00:00.000Z",
@@ -2101,6 +2072,25 @@
    ]
   },
   {
+   "id": "meetup-317766738",
+   "name": "Wrap up the Year!",
+   "start": "2026-12-30T18:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/practical-philosophy-club-stockholm/events/317766738/",
+   "cover": "https://secure.meetupstatic.com/photos/event/5/d/e/c/600_537504044.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Practical Philosophy Club - Stockholm 🇸🇪"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai"
+   ]
+  },
+  {
    "id": "evt-CHqb4QkC8N3gSzw",
    "name": "MALANKA 2026",
    "start": "2026-12-31T11:00:00.000Z",
@@ -2136,6 +2126,25 @@
    ],
    "categories": [
     "tech"
+   ]
+  },
+  {
+   "id": "meetup-317671290",
+   "name": "Become an AI Builder in 2027: Inside the ODSC AI Accelerator",
+   "start": "2027-01-06T18:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-data-sciece-odsc/events/317671290/",
+   "cover": "https://secure.meetupstatic.com/photos/event/a/a/8/600_537482728.jpeg",
+   "place": "",
+   "online": true,
+   "hosts": [
+    "ODSC AI Stockholm"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai"
    ]
   },
   {
