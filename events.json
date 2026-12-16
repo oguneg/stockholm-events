@@ -1,45 +1,6 @@
 {
- "updated": "2026-12-16T00:05:04+00:00",
+ "updated": "2026-12-16T15:08:19+00:00",
  "events": [
-  {
-   "id": "meetup-317437347",
-   "name": " How to Build Your Personal Brand with AI in 2027",
-   "start": "2026-12-15T23:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/startup-guidance/events/317437347/",
-   "cover": null,
-   "place": "",
-   "online": true,
-   "hosts": [
-    "Swedish Startup Launchpad"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "evt-s3ApiLbWdS1UxaH",
-   "name": "Jullunch",
-   "start": "2026-12-16T09:00:00.000Z",
-   "end": "2026-12-16T11:00:00.000Z",
-   "url": "https://luma.com/sh4aa489",
-   "cover": "https://images.lumacdn.com/gallery-images/image-gen/christmas/vector-ribbon-christmas-table-setting-with-candles-and-pine-spri.png",
-   "place": "Kalkbruksvägen 2, Vagnhärad",
-   "online": false,
-   "hosts": [
-    "Måleributiken i vagnhärad",
-    "Anna Lidman"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "food"
-   ]
-  },
   {
    "id": "meetup-317632009",
    "name": "Mentorship, UX & Surveys (Grafana ❤️‍🔥 OpenTelemetry Community Call #12)",
@@ -233,6 +194,25 @@
    ],
    "categories": [
     "tech"
+   ]
+  },
+  {
+   "id": "meetup-316020621",
+   "name": "SPRÅKFIKA med IM",
+   "start": "2026-12-16T16:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-sprakfika-meetup-group/events/316020621/",
+   "cover": "https://secure.meetupstatic.com/photos/event/4/e/f/3/600_498860211.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "IM Individuell Människohjälp"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai"
    ]
   },
   {
@@ -550,6 +530,25 @@
    ]
   },
   {
+   "id": "meetup-317798654",
+   "name": "Wednesday 2h intermediate badminton @Enskede Rakethall",
+   "start": "2026-12-16T18:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/sthlm-sports-outdoors/events/317798654/",
+   "cover": "https://secure.meetupstatic.com/photos/event/8/7/9/3/600_452974707.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Sports & Outdoors"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai"
+   ]
+  },
+  {
    "id": "meetup-317210890",
    "name": "Durable Execution for Microsoft Agent Framework on AKS",
    "start": "2026-12-16T19:00:00.000Z",
@@ -662,7 +661,6 @@
     "meetup"
    ],
    "categories": [
-    "ai",
     "tech"
    ]
   },
@@ -895,11 +893,14 @@
     "Naureen Nayyar"
    ],
    "sources": [
-    "luma"
+    "luma",
+    "meetup"
    ],
    "categories": [
-    "ai"
-   ]
+    "ai",
+    "tech"
+   ],
+   "alt_url": "https://www.meetup.com/stockholm-ai-safety/events/317848467/"
   },
   {
    "id": "evt-VjZI7MXpfZYisjv",
@@ -1012,8 +1013,7 @@
     "meetup"
    ],
    "categories": [
-    "ai",
-    "games"
+    "ai"
    ]
   },
   {
@@ -1328,6 +1328,25 @@
    ]
   },
   {
+   "id": "evt-YSMgKIuwukcwUvA",
+   "name": "The Good Neighbor - Sip & Paint",
+   "start": "2026-12-20T12:30:00.000Z",
+   "end": "2026-12-20T14:30:00.000Z",
+   "url": "https://luma.com/2so4uaht",
+   "cover": "https://images.lumacdn.com/uploads/cd/993b2c28-67fa-42b0-b428-3cc4ccf0c428.png",
+   "place": "Stockholm",
+   "online": false,
+   "hosts": [
+    "Firel Shaao"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "arts"
+   ]
+  },
+  {
    "id": "meetup-317631345",
    "name": "Improv Theater Workshop 🎭Sundays 2-4PM @ Folkuniversitet",
    "start": "2026-12-20T12:55:00.000Z",
@@ -1425,6 +1444,25 @@
    ]
   },
   {
+   "id": "meetup-317014340",
+   "name": "Basic + Intermediate SWEDISH",
+   "start": "2026-12-20T15:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/intercambio/events/317014340/",
+   "cover": "https://secure.meetupstatic.com/photos/event/4/e/9/f/600_525500127.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Language Exchange - STOCKHOLM"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
    "id": "meetup-317643137",
    "name": "How to Strategize and Execute Your Job Search with AI in One Hour",
    "start": "2026-12-21T23:00:00.000Z",
@@ -1441,6 +1479,25 @@
    ],
    "categories": [
     "tech"
+   ]
+  },
+  {
+   "id": "meetup-317845352",
+   "name": "Social Game Night",
+   "start": "2026-12-22T16:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-social-life/events/317845352/",
+   "cover": "https://secure.meetupstatic.com/photos/event/a/7/0/3/600_530802755.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Social Life"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
    ]
   },
   {
@@ -1479,6 +1536,25 @@
    ],
    "categories": [
     "ai",
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317847940",
+   "name": "How to Get a First Check from Silicon Valley Investors ",
+   "start": "2026-12-22T17:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-startup-founder-101/events/317847940/",
+   "cover": "https://secure.meetupstatic.com/photos/event/1/8/0/8/600_537606152.jpeg",
+   "place": "",
+   "online": true,
+   "hosts": [
+    "Stockholm Startup Founder 101"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
     "tech"
    ]
   },
@@ -1537,25 +1613,6 @@
    ],
    "categories": [
     "tech"
-   ]
-  },
-  {
-   "id": "meetup-317799570",
-   "name": "Wednesday 2h intermediate badminton @Enskede Rakethall",
-   "start": "2026-12-23T18:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/sthlm-sports-outdoors/events/317799570/",
-   "cover": "https://secure.meetupstatic.com/photos/event/8/7/9/3/600_452974707.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Sports & Outdoors"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai"
    ]
   },
   {
@@ -1632,6 +1689,25 @@
    ],
    "categories": [
     "games"
+   ]
+  },
+  {
+   "id": "meetup-317846315",
+   "name": "Practice Swedish - Group Discussion",
+   "start": "2026-12-27T17:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-learning-strategies-meetup-group/events/317846315/",
+   "cover": null,
+   "place": "",
+   "online": true,
+   "hosts": [
+    "Stockholm Learning Strategies Meetup Group"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai"
    ]
   },
   {
@@ -1907,6 +1983,25 @@
    "alt_url": "https://www.meetup.com/stockholm-startup-founder-101/events/317827942/"
   },
   {
+   "id": "meetup-317833852",
+   "name": "Hässelby boardgame meetup",
+   "start": "2027-01-09T12:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-boardgames-meetup-group/events/317833852/",
+   "cover": null,
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm (Hässelby) Boardgames Meetup Group"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
+   ]
+  },
+  {
    "id": "evt-GkYvf0KQaFkm9cO",
    "name": "Coffee & Chat at Fika & Fun Play café ☕",
    "start": "2027-01-12T09:00:00.000Z",
@@ -1987,6 +2082,26 @@
    ]
   },
   {
+   "id": "evt-QlEsPucynEedaK7",
+   "name": "Feminvest Run Club, RFWO (Run For Women's Ownership) — 2027 New Year Kickoff",
+   "start": "2027-01-13T11:00:00.000Z",
+   "end": "2027-01-13T13:00:00.000Z",
+   "url": "https://luma.com/s8juseag",
+   "cover": "https://images.lumacdn.com/uploads/9d/4a8b6199-e9c7-49a7-acad-783ffbdf1f94.jpg",
+   "place": "Gallerian Mall, Regeringsgatan 29, Stockholm",
+   "online": false,
+   "hosts": [
+    "Feminvest Community"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "fitness",
+    "running"
+   ]
+  },
+  {
    "id": "meetup-317750270",
    "name": "Jan 13 - Physical AI Meetup: General Purpose Robots",
    "start": "2027-01-13T17:00:00.000Z",
@@ -2002,7 +2117,6 @@
     "meetup"
    ],
    "categories": [
-    "ai",
     "tech"
    ]
   },
@@ -2514,6 +2628,25 @@
    ]
   },
   {
+   "id": "evt-zPtuWBNm0xmNK95",
+   "name": "Scaling Tech",
+   "start": "2027-02-03T16:00:00.000Z",
+   "end": "2027-02-03T18:30:00.000Z",
+   "url": "https://luma.com/hqwpi75f",
+   "cover": "https://images.lumacdn.com/gallery-images/87/247532fb-2a79-4de4-91b1-752855f5b1b8",
+   "place": "Jakobs Torg 1, Stockholm",
+   "online": false,
+   "hosts": [
+    "Morten Friis Møller"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
    "id": "evt-eyGma4osN2AKn4l",
    "name": "The Elephant in the Room. AI and the future of practice. For practitioners, powered by MoMo",
    "start": "2027-02-04T09:00:00.000Z",
@@ -2633,11 +2766,11 @@
   },
   {
    "id": "evt-n8V1g0C74CSkDLB",
-   "name": "Nutty Ventures | Nordic VC Nights: February 2026 Edition",
+   "name": "Nutty Ventures | Nordic VC Nights: February 2027 Edition",
    "start": "2027-02-22T15:30:00.000Z",
    "end": "2027-02-22T18:30:00.000Z",
    "url": "https://luma.com/vcnightsfeb2027",
-   "cover": "https://images.lumacdn.com/uploads/2p/02fb1717-c88d-420f-8c8a-dca94246d272.png",
+   "cover": "https://images.lumacdn.com/uploads/m0/b34be32d-a354-4367-80e5-3270499c1903.png",
    "place": "Malmskillnadsgatan 44A, Stockholm",
    "online": false,
    "hosts": [
