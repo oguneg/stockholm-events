@@ -1,257 +1,6 @@
 {
- "updated": "2026-12-19T09:54:07+00:00",
+ "updated": "2026-12-20T09:57:43+00:00",
  "events": [
-  {
-   "id": "meetup-317751018",
-   "name": "Ferris' Fika Forum #33",
-   "start": "2026-12-19T09:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-rust/events/317751018/",
-   "cover": "https://secure.meetupstatic.com/photos/event/3/c/4/9/600_535275433.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Rust"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai",
-    "games",
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317808548",
-   "name": "Founders Running Club :: Stockholm",
-   "start": "2026-12-19T09:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/founders-running-club-stockholm/events/317808548/",
-   "cover": null,
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Founders Running Club :: Stockholm"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317836505",
-   "name": "Saturday Morning Fika",
-   "start": "2026-12-19T09:15:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-fika-group/events/317836505/",
-   "cover": null,
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Fika Group"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317684571",
-   "name": "Kungsträdgården でスケート⛸️",
-   "start": "2026-12-19T09:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/speak-japanese-and-swedish-prata-japanska-och-svenska/events/317684571/",
-   "cover": null,
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Japanese social club Stockholm/Prata japanska i Stockholm!"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-314397646",
-   "name": "Open Roleplaying Game Meetup",
-   "start": "2026-12-19T11:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-roleplaying-guild/events/314397646/",
-   "cover": "https://secure.meetupstatic.com/photos/event/1/6/3/5/600_533825685.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Roleplaying Guild"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "meetup-317790398",
-   "name": "Crystal Healing and mingle (Free)",
-   "start": "2026-12-19T11:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/yoga-meditation-in-stockholm/events/317790398/",
-   "cover": "https://secure.meetupstatic.com/photos/event/b/8/2/c/600_537527148.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Yoga & Meditation Group"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games",
-    "tech"
-   ],
-   "alt_url": "https://www.meetup.com/energyapproach/events/317790369/"
-  },
-  {
-   "id": "meetup-317780409",
-   "name": "Crystal Healing and mingle (Free)",
-   "start": "2026-12-19T13:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/thevegetariancorner-com/events/317780409/",
-   "cover": "https://secure.meetupstatic.com/photos/event/d/f/9/9/600_537597241.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "THE VEGETARIAN CORNER"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai"
-   ]
-  },
-  {
-   "id": "meetup-316739517",
-   "name": "Intercambio sueco español/Utbyte svenska spanska",
-   "start": "2026-12-19T13:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/los-suecanoles/events/316739517/",
-   "cover": "https://secure.meetupstatic.com/photos/event/a/a/b/d/600_498943709.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Los Suecañoles for Swedish/Spanish Language Exchange"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games",
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317768097",
-   "name": "Visning: Stockholms stadsmuseum. Guldkorn: Vår guide väljer intressanta ämnen!",
-   "start": "2026-12-19T13:45:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-sprakfika-meetup-group/events/317768097/",
-   "cover": "https://secure.meetupstatic.com/photos/event/e/8/a/3/600_537419555.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "IM Individuell Människohjälp"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai"
-   ]
-  },
-  {
-   "id": "gametown-64pjgoj46ph3ib9pc4r62b9kcgq30b9pchhj4bb36gs3id1i6gpm6e1o6s-20261219",
-   "name": "Link In Bar: Holiday Special",
-   "start": "2026-12-19T17:00:00.000Z",
-   "end": "2026-12-20T02:00:00.000Z",
-   "allDay": false,
-   "url": "https://molly.events/e/3TMF3-77EVX",
-   "cover": null,
-   "place": "Slakthuset, Slakthusgatan 6",
-   "online": false,
-   "hosts": [],
-   "sources": [
-    "gametown"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "meetup-317633181",
-   "name": "Pub Crawl + Games + Clubbing (Meet New People!)",
-   "start": "2026-12-19T20:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-pub-crawl/events/317633181/",
-   "cover": "https://secure.meetupstatic.com/photos/event/1/4/1/7/600_536405143.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Nightlife"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "evt-EvKnkODggnVVutN",
-   "name": "Rules-The Release Party",
-   "start": "2026-12-19T21:00:00.000Z",
-   "end": "2026-12-20T02:00:00.000Z",
-   "url": "https://luma.com/74k5fpqn",
-   "cover": "https://images.lumacdn.com/uploads/7t/dfde5650-8c4e-4f90-9548-ae3d2e36dd9b.jpg",
-   "place": "Slakthusgatan 6, Johanneshov",
-   "online": false,
-   "hosts": [
-    "RD1"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "arts"
-   ]
-  },
-  {
-   "id": "meetup-317640355",
-   "name": "Sunday Heartfulness Meditation",
-   "start": "2026-12-20T07:50:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/heartfulness-meditation-stockholm/events/317640355/",
-   "cover": "https://secure.meetupstatic.com/photos/event/9/2/c/b/600_518857579.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Heartfulness Meditation Stockholm"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
   {
    "id": "evt-cGHPINYDHmlA3tZ",
    "name": "Seed to System | Founder Retreat",
@@ -288,6 +37,7 @@
     "meetup"
    ],
    "categories": [
+    "ai",
     "tech"
    ]
   },
@@ -341,25 +91,6 @@
    "online": true,
    "hosts": [
     "🌍 Stockholm Conversation Exchange | Daily Events!"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-314957027",
-   "name": "Stockholm Sunday Brunch Social",
-   "start": "2026-12-20T11:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-brunch-club/events/314957027/",
-   "cover": "https://secure.meetupstatic.com/photos/event/d/b/8/9/600_529676201.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Brunch Club"
    ],
    "sources": [
     "meetup"
@@ -430,6 +161,25 @@
    ]
   },
   {
+   "id": "evt-CxuRrAk4mArxnj1",
+   "name": "Workshop: Visual Branding",
+   "start": "2026-12-20T13:00:00.000Z",
+   "end": "2026-12-20T19:00:00.000Z",
+   "url": "https://luma.com/5ywm29ak",
+   "cover": "https://images.lumacdn.com/uploads/w4/742a1597-ed5e-4bbe-a77f-605add4a1fbe.png",
+   "place": "Stockholm",
+   "online": false,
+   "hosts": [
+    "Nicki"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "arts"
+   ]
+  },
+  {
    "id": "meetup-317804004",
    "name": "Tensta Spelar Board Game Afternoon",
    "start": "2026-12-20T14:00:00.000Z",
@@ -489,6 +239,25 @@
    ]
   },
   {
+   "id": "meetup-317647523",
+   "name": "Come As You Are: Open House Fika",
+   "start": "2026-12-20T15:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/the-house-of-soft-beasts/events/317647523/",
+   "cover": "https://secure.meetupstatic.com/photos/event/a/d/4/5/600_537104357.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "The House of Soft Beasts"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
    "id": "meetup-317014340",
    "name": "Basic + Intermediate SWEDISH",
    "start": "2026-12-20T15:30:00.000Z",
@@ -504,6 +273,7 @@
     "meetup"
    ],
    "categories": [
+    "ai",
     "tech"
    ]
   },
@@ -528,6 +298,27 @@
    ]
   },
   {
+   "id": "meetup-316539118",
+   "name": "Café português-sueco | Portugisisk-svenskt språkkafé",
+   "start": "2026-12-21T16:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/intercambio/events/316539118/",
+   "cover": "https://secure.meetupstatic.com/photos/event/8/3/f/600_500102111.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Language Exchange - STOCKHOLM"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai",
+    "games",
+    "tech"
+   ]
+  },
+  {
    "id": "meetup-317882444",
    "name": "@@Back in a cafe@@ Shogi in Stockholm",
    "start": "2026-12-21T16:30:00.000Z",
@@ -547,25 +338,6 @@
    ]
   },
   {
-   "id": "meetup-316539118",
-   "name": "Café português-sueco | Portugisisk-svenskt språkkafé",
-   "start": "2026-12-21T16:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/intercambio/events/316539118/",
-   "cover": "https://secure.meetupstatic.com/photos/event/8/3/f/600_500102111.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Language Exchange - STOCKHOLM"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
    "id": "meetup-317643137",
    "name": "How to Strategize and Execute Your Job Search with AI in One Hour",
    "start": "2026-12-21T23:00:00.000Z",
@@ -581,7 +353,6 @@
     "meetup"
    ],
    "categories": [
-    "ai",
     "tech"
    ]
   },
@@ -891,6 +662,27 @@
    ],
    "categories": [
     "ai",
+    "games",
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317692605",
+   "name": "Pub Crawl + Games + Clubbing (Meet New People!)",
+   "start": "2026-12-23T20:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-pub-crawl/events/317692605/",
+   "cover": "https://secure.meetupstatic.com/photos/event/1/4/1/7/600_536405143.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Nightlife"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games",
     "tech"
    ]
   },
@@ -911,25 +703,6 @@
    ],
    "categories": [
     "arts"
-   ]
-  },
-  {
-   "id": "meetup-317703748",
-   "name": "Thursday MCR Mahjong in Stockholm",
-   "start": "2026-12-24T16:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/tiger-mahjong-games/events/317703748/",
-   "cover": "https://secure.meetupstatic.com/photos/event/7/1/d/5/600_535829141.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Tiger Mahjong & Games"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
    ]
   },
   {
@@ -1029,6 +802,26 @@
    ]
   },
   {
+   "id": "meetup-317888446",
+   "name": "Christmas Day Bachata Night by iDance | Drop-in & Social | Paid entry",
+   "start": "2026-12-25T19:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-mingle-and-dance/events/317888446/",
+   "cover": "https://secure.meetupstatic.com/photos/event/b/9/9/8/600_537647512.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Mingle & Dance!"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games",
+    "tech"
+   ]
+  },
+  {
    "id": "evt-yCXiYlXFCRk28ho",
    "name": "UNDERDOG – Annandagssparring",
    "start": "2026-12-26T09:00:00.000Z",
@@ -1048,16 +841,16 @@
    ]
   },
   {
-   "id": "meetup-317722846",
-   "name": "Super Smash Ultimate Saturday in Stockholm",
-   "start": "2026-12-26T12:00:00.000Z",
+   "id": "meetup-316739518",
+   "name": "Intercambio sueco español/Utbyte svenska spanska",
+   "start": "2026-12-26T13:00:00.000Z",
    "end": null,
-   "url": "https://www.meetup.com/tiger-mahjong-games/events/317722846/",
-   "cover": "https://secure.meetupstatic.com/photos/event/8/7/a/e/600_536194734.jpeg",
+   "url": "https://www.meetup.com/los-suecanoles/events/316739518/",
+   "cover": "https://secure.meetupstatic.com/photos/event/a/a/b/d/600_498943709.jpeg",
    "place": "",
    "online": false,
    "hosts": [
-    "Tiger Mahjong & Games"
+    "Los Suecañoles for Swedish/Spanish Language Exchange"
    ],
    "sources": [
     "meetup"
@@ -1200,6 +993,7 @@
     "meetup"
    ],
    "categories": [
+    "games",
     "tech"
    ]
   },
@@ -1258,7 +1052,27 @@
    ],
    "categories": [
     "ai",
-    "games"
+    "games",
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317888449",
+   "name": "Bachata Night by iDance | Wednesday Drop-in & Social | Paid entry",
+   "start": "2026-12-30T18:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-mingle-and-dance/events/317888449/",
+   "cover": "https://secure.meetupstatic.com/photos/event/b/9/b/3/600_537647539.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Mingle & Dance!"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
    ]
   },
   {
@@ -1301,22 +1115,41 @@
    ]
   },
   {
-   "id": "meetup-317801327",
-   "name": "Sichuan Mahjong Night: A Classic Chinese Social Game",
-   "start": "2027-01-01T16:30:00.000Z",
+   "id": "meetup-317167881",
+   "name": "Stay tuned! Follow us on instagram👋",
+   "start": "2026-12-31T18:00:00.000Z",
    "end": null,
-   "url": "https://www.meetup.com/tiger-mahjong-games/events/317801327/",
-   "cover": "https://secure.meetupstatic.com/photos/event/7/3/6/9/600_535829545.jpeg",
+   "url": "https://www.meetup.com/sthlm-hikers-outdoors-group/events/317167881/",
+   "cover": null,
    "place": "",
    "online": false,
    "hosts": [
-    "Tiger Mahjong & Games"
+    "Sthlm Hikers - outdoors group"
    ],
    "sources": [
     "meetup"
    ],
    "categories": [
-    "games"
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317888681",
+   "name": "New Year's Eve with Nordic Society 🎉 ",
+   "start": "2026-12-31T18:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/nordic-society/events/317888681/",
+   "cover": "https://secure.meetupstatic.com/photos/event/a/7/e/4/600_537642980.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Nordic Society"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
    ]
   },
   {
@@ -1375,6 +1208,7 @@
    ],
    "categories": [
     "ai",
+    "games",
     "tech"
    ]
   },
@@ -1408,6 +1242,25 @@
    "online": true,
    "hosts": [
     "🌍 Stockholm Conversation Exchange | Daily Events!"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317365693",
+   "name": "How to Become the Person Organizations Want to Promote ",
+   "start": "2027-01-04T23:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/startup-guidance/events/317365693/",
+   "cover": null,
+   "place": "",
+   "online": true,
+   "hosts": [
+    "Swedish Startup Launchpad"
    ],
    "sources": [
     "meetup"
@@ -1491,7 +1344,46 @@
    ],
    "categories": [
     "ai",
+    "games",
     "tech"
+   ]
+  },
+  {
+   "id": "meetup-317858747",
+   "name": "How to Build Your Personal Brand with AI in 2027",
+   "start": "2027-01-06T23:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/startup-guidance/events/317858747/",
+   "cover": null,
+   "place": "",
+   "online": true,
+   "hosts": [
+    "Swedish Startup Launchpad"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317749527",
+   "name": "Kong Konnect 2027: Platform Roadmap & Vision",
+   "start": "2027-01-07T16:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/kong-stockholm/events/317749527/",
+   "cover": "https://secure.meetupstatic.com/photos/event/1/7/4/3/600_537485955.jpeg",
+   "place": "",
+   "online": true,
+   "hosts": [
+    "Kong/STOCKHOLM"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai"
    ]
   },
   {
@@ -1751,6 +1643,46 @@
    "categories": [
     "arts",
     "books",
+    "food"
+   ]
+  },
+  {
+   "id": "evt-3FMyfAA9glnUAiB",
+   "name": "SMPLENITE | brYdge",
+   "start": "2027-01-14T17:00:00.000Z",
+   "end": "2027-01-14T20:00:00.000Z",
+   "url": "https://luma.com/7rz4q6zv",
+   "cover": "https://images.lumacdn.com/uploads/nf/fd9aa4a7-1785-4e30-9d02-8fbe10241924.png",
+   "place": "under the fountain, Sergels Torg, Stockholm",
+   "online": false,
+   "hosts": [
+    "brYdge"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "arts"
+   ]
+  },
+  {
+   "id": "evt-GDIrG2D7Wz3prGf",
+   "name": "Tour of Europe: 🇬🇷🇭🇷🇷🇸🇧🇦🇲🇪🇲🇰 Balkans",
+   "start": "2027-01-14T17:00:00.000Z",
+   "end": "2027-01-14T19:00:00.000Z",
+   "url": "https://luma.com/vrd8h0nk",
+   "cover": "https://images.lumacdn.com/uploads/lk/302a11c9-2718-42f9-92db-0f1132973b2d.png",
+   "place": "Hornsgatan 149, Stockholm",
+   "online": false,
+   "hosts": [
+    "John Chang",
+    "Nurten Özkoray",
+    "Laura Wiegand"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
     "food"
    ]
   },
@@ -2034,6 +1966,25 @@
    ]
   },
   {
+   "id": "meetup-317703651",
+   "name": "GitHub Copilot App Hands-On: Canvases and Automations",
+   "start": "2027-01-21T17:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/microsoft-reactor-stockholm/events/317703651/",
+   "cover": "https://secure.meetupstatic.com/photos/event/5/6/b/600_537421387.jpeg",
+   "place": "",
+   "online": true,
+   "hosts": [
+    "Microsoft Reactor Stockholm"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
    "id": "evt-dXY0tp6EW80rl4k",
    "name": "NeurIPS Recap: What's Next for AI in 2027?",
    "start": "2027-01-22T17:00:00.000Z",
@@ -2270,6 +2221,25 @@
    ]
   },
   {
+   "id": "evt-Y9M7FS0l7VTSj8N",
+   "name": "ELSEWHERE",
+   "start": "2027-01-29T16:00:00.000Z",
+   "end": "2027-01-29T19:00:00.000Z",
+   "url": "https://luma.com/ecom96ts",
+   "cover": "https://images.lumacdn.com/uploads/wz/2f283786-ed49-4fc6-9df8-d40255676cc0.jpg",
+   "place": "Upplandsgatan 48, Stockholm",
+   "online": false,
+   "hosts": [
+    "INKY Studios"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "arts"
+   ]
+  },
+  {
    "id": "evt-39oPSECaKgxgp3v",
    "name": "AI on Your Terms: Understanding Cost and Control",
    "start": "2027-02-01T16:00:00.000Z",
@@ -2333,6 +2303,28 @@
    ],
    "categories": [
     "ai"
+   ]
+  },
+  {
+   "id": "evt-UYmbmeNf1AeqAfF",
+   "name": "Pitch a Failure! + AW Reception (Yorkseed)",
+   "start": "2027-02-03T16:00:00.000Z",
+   "end": "2027-02-03T18:00:00.000Z",
+   "url": "https://luma.com/lziqy1gw",
+   "cover": "https://images.lumacdn.com/uploads/mm/a3e5611f-a4ef-43e9-85c2-1e4526b1b3ec.png",
+   "place": "Birger Jarlsgatan 57 C, Stockholm",
+   "online": false,
+   "hosts": [
+    "Raphaela Mak",
+    "Team Techarena",
+    "Jessica Sophia Wong (Yorkseed Founder)",
+    "Yorkseed Global Capital Network"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "tech"
    ]
   },
   {
