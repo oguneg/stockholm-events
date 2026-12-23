@@ -1,142 +1,6 @@
 {
- "updated": "2026-12-22T11:03:47+00:00",
+ "updated": "2026-12-23T11:13:56+00:00",
  "events": [
-  {
-   "id": "meetup-317845352",
-   "name": "Social Game Night",
-   "start": "2026-12-22T16:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-social-life/events/317845352/",
-   "cover": "https://secure.meetupstatic.com/photos/event/a/7/0/3/600_530802755.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Social Life"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "meetup-317674069",
-   "name": "Regular Tuesday Riichi in Stockholm @ TigerMahjong",
-   "start": "2026-12-22T16:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-riichi/events/317674069/",
-   "cover": "https://secure.meetupstatic.com/photos/event/9/3/c/4/600_535597828.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Japanese Riichi Mahjong Meetups 🦆 Ankan Club"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "meetup-317819819",
-   "name": "#500 Nepalese dinner Reload, 20% discount @Everest 8848, near Hötorget",
-   "start": "2026-12-22T17:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/dinner_buddies/events/317819819/",
-   "cover": null,
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Dinner Buddies"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai",
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317847940",
-   "name": "How to Get a First Check from Silicon Valley Investors ",
-   "start": "2026-12-22T17:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-startup-founder-101/events/317847940/",
-   "cover": "https://secure.meetupstatic.com/photos/event/1/8/0/8/600_537606152.jpeg",
-   "place": "",
-   "online": true,
-   "hosts": [
-    "Stockholm Startup Founder 101"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317080046",
-   "name": "Stockholm Culture Exchange & Friend Making Meetup",
-   "start": "2026-12-22T17:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/nordic-society/events/317080046/",
-   "cover": "https://secure.meetupstatic.com/photos/event/9/3/5/b/600_535177723.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Nordic Society"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317909535",
-   "name": "2h Enskede intermediate badminton 🏸",
-   "start": "2026-12-22T19:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/sthlm-sports-outdoors/events/317909535/",
-   "cover": "https://secure.meetupstatic.com/photos/event/8/7/9/3/600_452974707.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Sports & Outdoors"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai",
-    "games",
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317798225",
-   "name": "How to Get Unstuck in Your 2027 Job Search",
-   "start": "2026-12-22T23:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/startup-guidance/events/317798225/",
-   "cover": null,
-   "place": "",
-   "online": true,
-   "hosts": [
-    "Swedish Startup Launchpad"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
   {
    "id": "meetup-317688275",
    "name": "Weekly Open Board Game Evening (every Wednesday)",
@@ -232,6 +96,7 @@
    ],
    "categories": [
     "ai",
+    "games",
     "tech"
    ]
   },
@@ -283,14 +148,15 @@
    "place": "",
    "online": false,
    "hosts": [
-    "Practical Philosophy Club - Stockholm 🇸🇪"
+    "Practical Philosophy 🇸🇪 Stockholm"
    ],
    "sources": [
     "meetup"
    ],
    "categories": [
     "ai",
-    "games"
+    "games",
+    "tech"
    ]
   },
   {
@@ -351,25 +217,6 @@
    ],
    "categories": [
     "arts"
-   ]
-  },
-  {
-   "id": "meetup-317537927",
-   "name": "🌈 A Queer Christmas - Christmas celebration @ Stockholm Gay House",
-   "start": "2026-12-24T14:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/outinsthlm/events/317537927/",
-   "cover": "https://secure.meetupstatic.com/photos/event/3/9/7/1/600_537254705.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "🏳️‍🌈  Out In: STHLM - The Queer Social Club of Stockholm"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
    ]
   },
   {
@@ -503,8 +350,7 @@
     "meetup"
    ],
    "categories": [
-    "games",
-    "tech"
+    "games"
    ]
   },
   {
@@ -599,7 +445,6 @@
     "meetup"
    ],
    "categories": [
-    "ai",
     "tech"
    ]
   },
@@ -657,7 +502,6 @@
     "meetup"
    ],
    "categories": [
-    "ai",
     "tech"
    ]
   },
@@ -755,7 +599,8 @@
     "meetup"
    ],
    "categories": [
-    "ai"
+    "ai",
+    "games"
    ]
   },
   {
@@ -839,6 +684,25 @@
    ]
   },
   {
+   "id": "meetup-317919308",
+   "name": "Standard Loneliness Package by Charles Yu ",
+   "start": "2026-12-29T17:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/short-story-afterwork/events/317919308/",
+   "cover": null,
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Short story Afterwork"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai"
+   ]
+  },
+  {
    "id": "meetup-317826845",
    "name": "Japanese dinner @MokuMoku, City center",
    "start": "2026-12-29T17:00:00.000Z",
@@ -855,7 +719,8 @@
    ],
    "categories": [
     "ai",
-    "games"
+    "games",
+    "tech"
    ]
   },
   {
@@ -874,7 +739,25 @@
     "meetup"
    ],
    "categories": [
-    "games",
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317145400",
+   "name": "Stockholm Culture Exchange & Friend Making Meetup",
+   "start": "2026-12-29T17:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/nordic-society/events/317145400/",
+   "cover": "https://secure.meetupstatic.com/photos/event/9/3/5/b/600_535177723.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Nordic Society"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
     "tech"
    ]
   },
@@ -1147,8 +1030,26 @@
     "meetup"
    ],
    "categories": [
-    "games",
     "tech"
+   ]
+  },
+  {
+   "id": "meetup-314957027",
+   "name": "Stockholm Sunday Brunch Social",
+   "start": "2027-01-03T11:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-brunch-club/events/314957027/",
+   "cover": "https://secure.meetupstatic.com/photos/event/d/b/8/9/600_529676201.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Brunch Club"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai"
    ]
   },
   {
@@ -1228,6 +1129,25 @@
    ]
   },
   {
+   "id": "meetup-317365693",
+   "name": "How to Become the Person Organizations Want to Promote ",
+   "start": "2027-01-04T23:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/startup-guidance/events/317365693/",
+   "cover": null,
+   "place": "",
+   "online": true,
+   "hosts": [
+    "Swedish Startup Launchpad"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
    "id": "evt-1J7bgzLoKlKEQg0",
    "name": "Designer Games Night",
    "start": "2027-01-05T16:00:00.000Z",
@@ -1241,6 +1161,25 @@
    ],
    "sources": [
     "luma"
+   ],
+   "categories": [
+    "games"
+   ]
+  },
+  {
+   "id": "meetup-317849851",
+   "name": "Regular Tuesday Riichi in Stockholm @ TigerMahjong",
+   "start": "2027-01-05T16:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-riichi/events/317849851/",
+   "cover": "https://secure.meetupstatic.com/photos/event/9/3/c/4/600_535597828.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Japanese Riichi Mahjong Meetups 🦆 Ankan Club"
+   ],
+   "sources": [
+    "meetup"
    ],
    "categories": [
     "games"
@@ -1419,7 +1358,8 @@
     "meetup"
    ],
    "categories": [
-    "ai"
+    "ai",
+    "games"
    ]
   },
   {
@@ -1780,6 +1720,27 @@
    ]
   },
   {
+   "id": "evt-62KiJYdzW8aHxCK",
+   "name": "Builders & Operators Dinner in Stockholm",
+   "start": "2027-01-14T17:30:00.000Z",
+   "end": "2027-01-14T20:30:00.000Z",
+   "url": "https://luma.com/ymbm878n",
+   "cover": "https://images.unsplash.com/photo-1543139465-aa8dc66dc427?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwzMHx8c3RvY2tob2xtfGVufDF8fHx8MTc5NjczNjkzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+   "place": "Regeringsgatan 111, Stockholm",
+   "online": false,
+   "hosts": [
+    "Kiran Modi",
+    "Christian Eggert",
+    "Neil S W Murray"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
    "id": "meetup-317603860",
    "name": "The Garage Improv Comedy Club - at Hagagatan 48",
    "start": "2027-01-14T18:00:00.000Z",
@@ -1823,7 +1784,7 @@
    "start": "2027-01-17T13:00:00.000Z",
    "end": "2027-01-17T15:00:00.000Z",
    "url": "https://luma.com/2dxzntak",
-   "cover": "https://images.lumacdn.com/uploads/zg/904ed3c6-ae40-4d5e-a229-ccb95ba8c5bb.png",
+   "cover": "https://images.lumacdn.com/uploads/4r/7d7460c4-9472-4895-bccf-df07845f5e40.png",
    "place": "Teknikringen 1, Stockholm",
    "online": false,
    "hosts": [
@@ -1968,7 +1929,8 @@
    "place": "Stockholm",
    "online": false,
    "hosts": [
-    "Jenny Barreto"
+    "Jenny Barreto",
+    "Sorora Club"
    ],
    "sources": [
     "luma"
@@ -2068,7 +2030,7 @@
    "end": "2027-01-22T19:00:00.000Z",
    "url": "https://luma.com/xex8fwye",
    "cover": "https://images.lumacdn.com/uploads/ls/9f5defe9-0c0d-4522-abda-b79fc41a9ba1.png",
-   "place": "Surbrunnsgatan 10, Stockholm",
+   "place": "Stockholm",
    "online": false,
    "hosts": [
     "Houda"
@@ -2111,6 +2073,27 @@
    "place": "Gallerian Mall, Regeringsgatan 25, Stockholm",
    "online": false,
    "hosts": [],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "ai"
+   ]
+  },
+  {
+   "id": "evt-IyzxF2XFFjl6CAp",
+   "name": "Brunch ‘n’ Learn: Agentic Era of Finance",
+   "start": "2027-01-26T07:30:00.000Z",
+   "end": "2027-01-26T09:30:00.000Z",
+   "url": "https://luma.com/finance-brunch-stockholm",
+   "cover": "https://images.lumacdn.com/uploads/oq/e5f0e6c1-9f8c-4291-8068-f0bf9da689d7.jpg",
+   "place": "Holländargatan 17B, Stockholm",
+   "online": false,
+   "hosts": [
+    "Greenstep Events",
+    "Arthur",
+    "Fredrik Malmsten"
+   ],
    "sources": [
     "luma"
    ],
@@ -2336,25 +2319,6 @@
    ]
   },
   {
-   "id": "evt-Y9M7FS0l7VTSj8N",
-   "name": "ELSEWHERE",
-   "start": "2027-01-29T16:00:00.000Z",
-   "end": "2027-01-29T19:00:00.000Z",
-   "url": "https://luma.com/ecom96ts",
-   "cover": "https://images.lumacdn.com/uploads/wz/2f283786-ed49-4fc6-9df8-d40255676cc0.jpg",
-   "place": "Upplandsgatan 48, Stockholm",
-   "online": false,
-   "hosts": [
-    "INKY Studios"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "arts"
-   ]
-  },
-  {
    "id": "evt-39oPSECaKgxgp3v",
    "name": "AI on Your Terms: Understanding Cost and Control",
    "start": "2027-02-01T16:00:00.000Z",
@@ -2384,8 +2348,8 @@
    "place": "Stockholm",
    "online": false,
    "hosts": [
-    "Sting Events",
     "Mia de Besche",
+    "Sting Events",
     "Kasia Mikoluk"
    ],
    "sources": [
@@ -2467,7 +2431,7 @@
    "start": "2027-02-04T09:00:00.000Z",
    "end": "2027-02-04T11:00:00.000Z",
    "url": "https://luma.com/emnxjl4q",
-   "cover": "https://images.lumacdn.com/uploads/zg/904ed3c6-ae40-4d5e-a229-ccb95ba8c5bb.png",
+   "cover": "https://images.lumacdn.com/uploads/4r/7d7460c4-9472-4895-bccf-df07845f5e40.png",
    "place": "Teknikringen 1, Stockholm",
    "online": false,
    "hosts": [
