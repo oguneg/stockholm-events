@@ -1,205 +1,6 @@
 {
- "updated": "2026-12-23T11:13:56+00:00",
+ "updated": "2026-12-24T11:13:32+00:00",
  "events": [
-  {
-   "id": "meetup-317688275",
-   "name": "Weekly Open Board Game Evening (every Wednesday)",
-   "start": "2026-12-23T15:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/hop-vine-events/events/317688275/",
-   "cover": "https://secure.meetupstatic.com/photos/event/5/f/f/1/600_530484561.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Hop & Vine Events"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games",
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317049116",
-   "name": "Tysk-Svensk fika | Deutsch-Schwedische Fika",
-   "start": "2026-12-23T16:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/intercambio/events/317049116/",
-   "cover": "https://secure.meetupstatic.com/photos/event/2/2/f/d/600_529628957.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Language Exchange - STOCKHOLM"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317815201",
-   "name": "Winter Party & Potluck – An Evening of Food, Music, Laughter and New Friends!",
-   "start": "2026-12-23T16:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-dance-meetup/events/317815201/",
-   "cover": null,
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Dance Meetup"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai",
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317689566",
-   "name": "Roller skating class ",
-   "start": "2026-12-23T16:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-roller-skating/events/317689566/",
-   "cover": "https://secure.meetupstatic.com/photos/event/3/9/c/600_535560924.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Inline/Roller Skating"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317690099",
-   "name": "Svensk-kinesiskt språkkafé! | 瑞典语-中文咖啡角!",
-   "start": "2026-12-23T17:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/intercambio/events/317690099/",
-   "cover": "https://secure.meetupstatic.com/photos/event/5/3/4/600_502321332.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Language Exchange - STOCKHOLM"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai",
-    "games",
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317070716",
-   "name": "スウェ本語！！Swehongo: Japanese Language Social ！",
-   "start": "2026-12-23T17:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/speak-japanese-and-swedish-prata-japanska-och-svenska/events/317070716/",
-   "cover": null,
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Japanese social club Stockholm/Prata japanska i Stockholm!"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317689835",
-   "name": "🌍 Founders for Founders (F4F): Meetup for Entrepreneurs",
-   "start": "2026-12-23T17:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-english/events/317689835/",
-   "cover": "https://secure.meetupstatic.com/photos/event/7/8/d/f/600_535290943.jpeg",
-   "place": "",
-   "online": true,
-   "hosts": [
-    "🌍 Stockholm Conversation Exchange | Daily Events!"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317571156",
-   "name": "A Christmas greeting from my favourite thinker",
-   "start": "2026-12-23T18:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/practical-philosophy-club-stockholm/events/317571156/",
-   "cover": "https://secure.meetupstatic.com/photos/event/8/5/c/d/600_536974253.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Practical Philosophy 🇸🇪 Stockholm"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai",
-    "games",
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317799570",
-   "name": "Wednesday 2h intermediate badminton @Enskede Rakethall",
-   "start": "2026-12-23T18:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/sthlm-sports-outdoors/events/317799570/",
-   "cover": "https://secure.meetupstatic.com/photos/event/8/7/9/3/600_452974707.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Sports & Outdoors"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai",
-    "games",
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317692605",
-   "name": "Pub Crawl + Games + Clubbing (Meet New People!)",
-   "start": "2026-12-23T20:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-pub-crawl/events/317692605/",
-   "cover": "https://secure.meetupstatic.com/photos/event/1/4/1/7/600_536405143.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Nightlife"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games",
-    "tech"
-   ]
-  },
   {
    "id": "evt-O8byomKsHCEc7Gp",
    "name": "Stockholm - Kalle Anka (Donald Duck) Watching Party for those staying over the Christmas holidays!",
@@ -259,6 +60,26 @@
    ]
   },
   {
+   "id": "meetup-317706213",
+   "name": "Pub Crawl + Games + Clubbing (Meet New People!)",
+   "start": "2026-12-24T20:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-pub-crawl/events/317706213/",
+   "cover": "https://secure.meetupstatic.com/photos/event/1/4/1/7/600_536405143.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Nightlife"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games",
+    "tech"
+   ]
+  },
+  {
    "id": "meetup-317685868",
    "name": "Christmas Connect",
    "start": "2026-12-25T10:00:00.000Z",
@@ -293,7 +114,7 @@
     "meetup"
    ],
    "categories": [
-    "tech"
+    "games"
    ]
   },
   {
@@ -487,25 +308,6 @@
    ]
   },
   {
-   "id": "meetup-311739734",
-   "name": "Stockholm Sunday Brunch Social",
-   "start": "2026-12-27T11:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-brunch-club/events/311739734/",
-   "cover": "https://secure.meetupstatic.com/photos/event/d/b/8/9/600_529676201.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Brunch Club"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
    "id": "meetup-317734324",
    "name": "Intermediate - Advanced ENGLISH",
    "start": "2026-12-27T12:00:00.000Z",
@@ -560,7 +362,6 @@
     "meetup"
    ],
    "categories": [
-    "ai",
     "tech"
    ]
   },
@@ -619,6 +420,25 @@
     "meetup"
    ],
    "categories": [
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317931854",
+   "name": "First contact",
+   "start": "2026-12-28T13:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/in-person-aging-in-stockholm-meetup-group/events/317931854/",
+   "cover": "https://secure.meetupstatic.com/photos/event/8/f/f/a/600_537696858.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "In person aging in Stockholm Meetup Group"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
     "ai",
     "tech"
    ]
@@ -664,6 +484,25 @@
    ]
   },
   {
+   "id": "meetup-317931764",
+   "name": "Social Game Night",
+   "start": "2026-12-29T16:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-social-life/events/317931764/",
+   "cover": "https://secure.meetupstatic.com/photos/event/a/7/0/3/600_530802755.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Social Life"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
+   ]
+  },
+  {
    "id": "meetup-317907378",
    "name": "Build Your AI Startup in 2027: Ask Founder Institute Anything",
    "start": "2026-12-29T16:00:00.000Z",
@@ -679,7 +518,6 @@
     "meetup"
    ],
    "categories": [
-    "ai",
     "tech"
    ]
   },
@@ -734,25 +572,6 @@
    "online": false,
    "hosts": [
     "Language Exchange - STOCKHOLM"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317145400",
-   "name": "Stockholm Culture Exchange & Friend Making Meetup",
-   "start": "2026-12-29T17:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/nordic-society/events/317145400/",
-   "cover": "https://secure.meetupstatic.com/photos/event/9/3/5/b/600_535177723.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Nordic Society"
    ],
    "sources": [
     "meetup"
@@ -819,6 +638,45 @@
    ]
   },
   {
+   "id": "meetup-317775865",
+   "name": "Weekly Open Board Game Evening (every Wednesday)",
+   "start": "2026-12-30T15:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/hop-vine-events/events/317775865/",
+   "cover": "https://secure.meetupstatic.com/photos/event/5/f/f/1/600_530484561.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Hop & Vine Events"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games",
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317147652",
+   "name": "Tysk-Svensk fika | Deutsch-Schwedische Fika",
+   "start": "2026-12-30T16:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/intercambio/events/317147652/",
+   "cover": "https://secure.meetupstatic.com/photos/event/2/2/f/d/600_529628957.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Language Exchange - STOCKHOLM"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
    "id": "meetup-317777107",
    "name": "Extra Wednesday Riichi in Stockholm @ TigerMahjong",
    "start": "2026-12-30T16:30:00.000Z",
@@ -834,6 +692,124 @@
     "meetup"
    ],
    "categories": [
+    "games"
+   ]
+  },
+  {
+   "id": "meetup-317530219",
+   "name": "Roller skating class ",
+   "start": "2026-12-30T16:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-roller-skating/events/317530219/",
+   "cover": "https://secure.meetupstatic.com/photos/event/3/9/c/600_535560924.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Inline/Roller Skating"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317931700",
+   "name": "Commitment",
+   "start": "2026-12-30T17:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/psychology-discussion-fika/events/317931700/",
+   "cover": "https://secure.meetupstatic.com/photos/event/7/7/5/e/600_533970558.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Psychology Discussion Fika"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai",
+    "games",
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317070719",
+   "name": "スウェ本語！！Swehongo: Japanese Language Social ！",
+   "start": "2026-12-30T17:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/speak-japanese-and-swedish-prata-japanska-och-svenska/events/317070719/",
+   "cover": null,
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Japanese social club Stockholm/Prata japanska i Stockholm!"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317777375",
+   "name": "🌍 Founders for Founders (F4F): Meetup for Entrepreneurs",
+   "start": "2026-12-30T17:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-english/events/317777375/",
+   "cover": "https://secure.meetupstatic.com/photos/event/7/8/d/f/600_535290943.jpeg",
+   "place": "",
+   "online": true,
+   "hosts": [
+    "🌍 Stockholm Conversation Exchange | Daily Events!"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317933017",
+   "name": "Dinner with the Future – What Will Make Us Human in 2030?",
+   "start": "2026-12-30T17:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/dinner-with-the-future/events/317933017/",
+   "cover": "https://secure.meetupstatic.com/photos/event/9/3/9/d/600_537697789.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Dinner with the Future"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai",
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317766738",
+   "name": "Wrap up the Year!",
+   "start": "2026-12-30T18:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/practical-philosophy-club-stockholm/events/317766738/",
+   "cover": "https://secure.meetupstatic.com/photos/event/5/d/e/c/600_537504044.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Practical Philosophy 🇸🇪 Stockholm"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai",
     "games"
    ]
   },
@@ -916,26 +892,6 @@
    ]
   },
   {
-   "id": "meetup-317888681",
-   "name": "New Year's Eve with Nordic Society 🎉 ",
-   "start": "2026-12-31T18:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/nordic-society/events/317888681/",
-   "cover": "https://secure.meetupstatic.com/photos/event/a/7/e/4/600_537642980.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Nordic Society"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai",
-    "tech"
-   ]
-  },
-  {
    "id": "meetup-317167881",
    "name": "Stay tuned! Follow us on instagram👋",
    "start": "2026-12-31T18:00:00.000Z",
@@ -946,6 +902,25 @@
    "online": false,
    "hosts": [
     "Sthlm Hikers - outdoors group"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317888681",
+   "name": "New Year's Eve with Nordic Society 🎉 ",
+   "start": "2026-12-31T18:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/nordic-society/events/317888681/",
+   "cover": "https://secure.meetupstatic.com/photos/event/a/7/e/4/600_537642980.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Nordic Society"
    ],
    "sources": [
     "meetup"
@@ -971,6 +946,7 @@
    ],
    "categories": [
     "ai",
+    "games",
     "tech"
    ]
   },
@@ -1049,7 +1025,8 @@
     "meetup"
    ],
    "categories": [
-    "ai"
+    "ai",
+    "tech"
    ]
   },
   {
@@ -1110,6 +1087,26 @@
    ]
   },
   {
+   "id": "meetup-317931129",
+   "name": "Café português-sueco | Portugisisk-svenskt språkkafé",
+   "start": "2027-01-04T16:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/intercambio/events/317931129/",
+   "cover": "https://secure.meetupstatic.com/photos/event/8/3/f/600_500102111.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Language Exchange - STOCKHOLM"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games",
+    "tech"
+   ]
+  },
+  {
    "id": "meetup-317845388",
    "name": "How to Land a Job in 2027: Build Your Strategy for the New YearD",
    "start": "2027-01-04T23:00:00.000Z",
@@ -1167,6 +1164,45 @@
    ]
   },
   {
+   "id": "meetup-317932331",
+   "name": "Going Meta S04E03 – Graphs With Meaning: Relate Meets the Ontology Spec",
+   "start": "2027-01-05T16:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/friends-of-neo4j-stockholm/events/317932331/",
+   "cover": "https://secure.meetupstatic.com/photos/event/9/1/3/c/600_537697180.jpeg",
+   "place": "",
+   "online": true,
+   "hosts": [
+    "Graph Database Stockholm"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai",
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317931941",
+   "name": "Is 2027 Your Year to Start? Ask Founder Institute Anything",
+   "start": "2027-01-05T16:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-startup-founder-101/events/317931941/",
+   "cover": "https://secure.meetupstatic.com/photos/event/9/0/0/c/600_537696876.jpeg",
+   "place": "",
+   "online": true,
+   "hosts": [
+    "Stockholm Startup Founder 101"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
    "id": "meetup-317849851",
    "name": "Regular Tuesday Riichi in Stockholm @ TigerMahjong",
    "start": "2027-01-05T16:30:00.000Z",
@@ -1183,6 +1219,27 @@
    ],
    "categories": [
     "games"
+   ]
+  },
+  {
+   "id": "meetup-317673028",
+   "name": "Svensk-kinesiskt språkkafé! | 瑞典语-中文咖啡角!",
+   "start": "2027-01-06T17:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/intercambio/events/317673028/",
+   "cover": "https://secure.meetupstatic.com/photos/event/5/3/4/600_502321332.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Language Exchange - STOCKHOLM"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai",
+    "games",
+    "tech"
    ]
   },
   {
@@ -1416,6 +1473,7 @@
     "meetup"
    ],
    "categories": [
+    "ai",
     "tech"
    ]
   },
@@ -1433,6 +1491,25 @@
    ],
    "sources": [
     "luma"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317825512",
+   "name": "GitHub Copilot App Hands-On: Skills, Custom Agents, MCP, and Plugins",
+   "start": "2027-01-13T07:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/microsoft-reactor-stockholm/events/317825512/",
+   "cover": "https://secure.meetupstatic.com/photos/event/2/f/a/4/600_537672196.jpeg",
+   "place": "",
+   "online": true,
+   "hosts": [
+    "Microsoft Reactor Stockholm"
+   ],
+   "sources": [
+    "meetup"
    ],
    "categories": [
     "tech"
@@ -1726,7 +1803,7 @@
    "end": "2027-01-14T20:30:00.000Z",
    "url": "https://luma.com/ymbm878n",
    "cover": "https://images.unsplash.com/photo-1543139465-aa8dc66dc427?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwzMHx8c3RvY2tob2xtfGVufDF8fHx8MTc5NjczNjkzNnww&ixlib=rb-4.1.0&q=80&w=1080",
-   "place": "Regeringsgatan 111, Stockholm",
+   "place": "Stockholm",
    "online": false,
    "hosts": [
     "Kiran Modi",
@@ -2375,6 +2452,27 @@
     "Oscar Folkesson",
     "Femke Dullaart",
     "Gunnar Risting",
+    "Team Techarena"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "ai"
+   ]
+  },
+  {
+   "id": "evt-Ef6nc2qKlnERubx",
+   "name": "From scattered knowledge to building your company brain",
+   "start": "2027-02-03T16:00:00.000Z",
+   "end": "2027-02-03T19:00:00.000Z",
+   "url": "https://luma.com/ztai2ppm",
+   "cover": "https://images.lumacdn.com/uploads/5v/ebe8a1a0-634c-44b2-a002-0f6754495dac.png",
+   "place": "Pyramidvägen 7, Solna",
+   "online": false,
+   "hosts": [
+    "Fria Khorshid",
+    "Josefine Boqvist",
     "Team Techarena"
    ],
    "sources": [
