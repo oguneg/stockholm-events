@@ -1,64 +1,6 @@
 {
- "updated": "2026-12-26T10:50:58+00:00",
+ "updated": "2026-12-27T10:59:00+00:00",
  "events": [
-  {
-   "id": "meetup-317895550",
-   "name": "Founders Running Club :: Stockholm",
-   "start": "2026-12-26T09:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/founders-running-club-stockholm/events/317895550/",
-   "cover": null,
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Founders Running Club :: Stockholm"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-316739518",
-   "name": "Intercambio sueco español/Utbyte svenska spanska",
-   "start": "2026-12-26T13:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/los-suecanoles/events/316739518/",
-   "cover": "https://secure.meetupstatic.com/photos/event/a/a/b/d/600_498943709.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Los Suecañoles for Swedish/Spanish Language Exchange"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "meetup-317727880",
-   "name": "Pub Crawl + Games + Clubbing (Meet New People!)",
-   "start": "2026-12-26T20:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-pub-crawl/events/317727880/",
-   "cover": "https://secure.meetupstatic.com/photos/event/1/4/1/7/600_536405143.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Nightlife"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games",
-    "tech"
-   ]
-  },
   {
    "id": "meetup-317861697",
    "name": "December Writathon (Writing Marathon)",
@@ -114,6 +56,25 @@
    ],
    "categories": [
     "games"
+   ]
+  },
+  {
+   "id": "evt-NXsWBBWK1aPHEGH",
+   "name": "A Year-End Reflection & Writing Session",
+   "start": "2026-12-27T12:00:00.000Z",
+   "end": "2026-12-27T14:00:00.000Z",
+   "url": "https://luma.com/1izgta6r",
+   "cover": "https://images.lumacdn.com/uploads/ru/6fd54582-1aad-4b97-9f6f-80eebe576539.png",
+   "place": "Bellmansgatan 26, Stockholm",
+   "online": false,
+   "hosts": [
+    "Creatives Getting Coffee"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "arts"
    ]
   },
   {
@@ -224,6 +185,25 @@
    "online": false,
    "hosts": [
     "Stockholm Japanese Riichi Mahjong Meetups 🦆 Ankan Club"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
+   ]
+  },
+  {
+   "id": "meetup-317882447",
+   "name": "@@Back in a cafe@@ Shogi in Stockholm",
+   "start": "2026-12-28T16:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/japanese-chess-in-stockholm/events/317882447/",
+   "cover": null,
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Japanese Chess in Stockholm"
    ],
    "sources": [
     "meetup"
@@ -347,7 +327,6 @@
     "meetup"
    ],
    "categories": [
-    "games",
     "tech"
    ]
   },
@@ -567,6 +546,26 @@
    ]
   },
   {
+   "id": "meetup-317780093",
+   "name": "Pub Crawl + Games + Clubbing (Meet New People!)",
+   "start": "2026-12-30T20:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-pub-crawl/events/317780093/",
+   "cover": "https://secure.meetupstatic.com/photos/event/1/4/1/7/600_536405143.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Nightlife"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games",
+    "tech"
+   ]
+  },
+  {
    "id": "evt-H0F7xI3KktBmXVR",
    "name": "NEW YEARS MGRC RAVERUN",
    "start": "2026-12-31T09:00:00.000Z",
@@ -724,22 +723,22 @@
    ]
   },
   {
-   "id": "meetup-317685858",
-   "name": "Återhämtning / Recharge",
-   "start": "2027-01-03T08:00:00.000Z",
+   "id": "meetup-317809562",
+   "name": "Intercambio sueco español/Utbyte svenska spanska",
+   "start": "2027-01-02T13:00:00.000Z",
    "end": null,
-   "url": "https://www.meetup.com/meetup-group-cjvyvocl/events/317685858/",
-   "cover": "https://secure.meetupstatic.com/photos/event/b/5/7/6/600_537406454.jpeg",
+   "url": "https://www.meetup.com/los-suecanoles/events/317809562/",
+   "cover": "https://secure.meetupstatic.com/photos/event/a/a/b/d/600_498943709.jpeg",
    "place": "",
    "online": false,
    "hosts": [
-    "Dare to Live"
+    "Los Suecañoles for Swedish/Spanish Language Exchange"
    ],
    "sources": [
     "meetup"
    ],
    "categories": [
-    "tech"
+    "games"
    ]
   },
   {
@@ -758,7 +757,6 @@
     "meetup"
    ],
    "categories": [
-    "ai",
     "tech"
    ]
   },
@@ -801,6 +799,25 @@
    ]
   },
   {
+   "id": "meetup-317965394",
+   "name": "Free Meditation Course",
+   "start": "2027-01-03T12:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/sahaja-yoga-stockholm/events/317965394/",
+   "cover": "https://secure.meetupstatic.com/photos/event/9/a/a/3/600_516939587.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Sahaja Yoga Stockholm"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
+   ]
+  },
+  {
    "id": "evt-nBT5aGY4tW4Tanc",
    "name": "Dear Future Me: A New Year Letter-Writing Afternoon ✉️",
    "start": "2027-01-03T14:00:00.000Z",
@@ -836,25 +853,6 @@
    ],
    "categories": [
     "tech"
-   ]
-  },
-  {
-   "id": "meetup-317836927",
-   "name": "@@Back in a cafe@@ Shogi in Stockholm",
-   "start": "2027-01-04T16:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/japanese-chess-in-stockholm/events/317836927/",
-   "cover": null,
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Japanese Chess in Stockholm"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
    ]
   },
   {
@@ -1636,6 +1634,7 @@
     "meetup"
    ],
    "categories": [
+    "ai",
     "tech"
    ]
   },
@@ -1782,6 +1781,25 @@
    ]
   },
   {
+   "id": "meetup-317860130",
+   "name": "Dating Pitch Club Stockholm | 15 januari | Vänner pitchar sina singelvänner",
+   "start": "2027-01-15T16:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/dating-pitch-club-stockholm-40/events/317860130/",
+   "cover": "https://secure.meetupstatic.com/photos/event/2/9/4/6/600_537490566.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Dating Pitch Club Stockholm – Real Life Dating Events"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai"
+   ]
+  },
+  {
    "id": "evt-SrzcYbTMrn7HZHe",
    "name": "Those Who Never Arrived",
    "start": "2027-01-16T15:00:00.000Z",
@@ -1878,6 +1896,25 @@
     "ai",
     "arts",
     "books"
+   ]
+  },
+  {
+   "id": "meetup-317659839",
+   "name": "Tech Talk",
+   "start": "2027-01-19T17:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-oracle/events/317659839/",
+   "cover": null,
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Oracle"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
    ]
   },
   {
@@ -2557,6 +2594,27 @@
    "online": false,
    "hosts": [
     "Morten Friis Møller"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
+   "id": "evt-ancLTCOfW6fozxl",
+   "name": "Venture Night @ Techarena 2027 – The Ultimate Startup & Investor Experience!",
+   "start": "2027-02-03T17:00:00.000Z",
+   "end": "2027-02-03T20:00:00.000Z",
+   "url": "https://luma.com/VentureNight_Stockholm",
+   "cover": "https://images.lumacdn.com/uploads/zf/88a72bc8-9f46-44ae-874d-b0c01acdfdfb.png",
+   "place": "Östgötagatan 12, Stockholm",
+   "online": false,
+   "hosts": [
+    "TechEmbassy",
+    "Team Techarena",
+    "Volodymyr Demianenko"
    ],
    "sources": [
     "luma"
