@@ -1,159 +1,6 @@
 {
- "updated": "2026-12-27T10:59:00+00:00",
+ "updated": "2026-12-28T12:51:29+00:00",
  "events": [
-  {
-   "id": "meetup-317861697",
-   "name": "December Writathon (Writing Marathon)",
-   "start": "2026-12-27T10:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/shutupandwritestockholm/events/317861697/",
-   "cover": "https://secure.meetupstatic.com/photos/event/1/e/5/8/600_536587768.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Shut Up & Write!® Stockholm"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317031558",
-   "name": "Español-Sueco conversación | Spanska-Svenska",
-   "start": "2026-12-27T10:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/intercambio/events/317031558/",
-   "cover": "https://secure.meetupstatic.com/photos/event/9/f/e/e/600_505540942.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Language Exchange - STOCKHOLM"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317733973",
-   "name": "Sunday Church Service",
-   "start": "2026-12-27T11:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-new-church-meetup-group/events/317733973/",
-   "cover": "https://secure.meetupstatic.com/photos/event/5/8/d/0/600_532702736.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm New Church Meetup Group"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "evt-NXsWBBWK1aPHEGH",
-   "name": "A Year-End Reflection & Writing Session",
-   "start": "2026-12-27T12:00:00.000Z",
-   "end": "2026-12-27T14:00:00.000Z",
-   "url": "https://luma.com/1izgta6r",
-   "cover": "https://images.lumacdn.com/uploads/ru/6fd54582-1aad-4b97-9f6f-80eebe576539.png",
-   "place": "Bellmansgatan 26, Stockholm",
-   "online": false,
-   "hosts": [
-    "Creatives Getting Coffee"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "arts"
-   ]
-  },
-  {
-   "id": "meetup-317734324",
-   "name": "Intermediate - Advanced ENGLISH",
-   "start": "2026-12-27T12:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/intercambio/events/317734324/",
-   "cover": null,
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Language Exchange - STOCKHOLM"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai",
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317736232",
-   "name": "Sunday MCR Mahjong in Stockholm",
-   "start": "2026-12-27T15:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/tiger-mahjong-games/events/317736232/",
-   "cover": "https://secure.meetupstatic.com/photos/event/7/1/d/5/600_535829141.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Tiger Mahjong & Games"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "meetup-317105904",
-   "name": "Basic + Intermediate SWEDISH",
-   "start": "2026-12-27T15:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/intercambio/events/317105904/",
-   "cover": "https://secure.meetupstatic.com/photos/event/4/e/9/f/600_525500127.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Language Exchange - STOCKHOLM"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317846315",
-   "name": "Practice Swedish - Group Discussion",
-   "start": "2026-12-27T17:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-learning-strategies-meetup-group/events/317846315/",
-   "cover": null,
-   "place": "",
-   "online": true,
-   "hosts": [
-    "Stockholm Learning Strategies Meetup Group"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai"
-   ]
-  },
   {
    "id": "meetup-317931854",
    "name": "First contact",
@@ -327,6 +174,7 @@
     "meetup"
    ],
    "categories": [
+    "games",
     "tech"
    ]
   },
@@ -780,25 +628,6 @@
    ]
   },
   {
-   "id": "meetup-314957027",
-   "name": "Stockholm Sunday Brunch Social",
-   "start": "2027-01-03T11:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-brunch-club/events/314957027/",
-   "cover": "https://secure.meetupstatic.com/photos/event/d/b/8/9/600_529676201.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Brunch Club"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
    "id": "meetup-317965394",
    "name": "Free Meditation Course",
    "start": "2027-01-03T12:00:00.000Z",
@@ -837,6 +666,44 @@
    ]
   },
   {
+   "id": "meetup-317823361",
+   "name": "Sunday MCR Mahjong in Stockholm",
+   "start": "2027-01-03T15:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/tiger-mahjong-games/events/317823361/",
+   "cover": "https://secure.meetupstatic.com/photos/event/7/1/d/5/600_535829141.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Tiger Mahjong & Games"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
+   ]
+  },
+  {
+   "id": "meetup-317823661",
+   "name": "Basic + Intermediate SWEDISH",
+   "start": "2027-01-03T15:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/intercambio/events/317823661/",
+   "cover": "https://secure.meetupstatic.com/photos/event/4/e/9/f/600_525500127.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Language Exchange - STOCKHOLM"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
    "id": "meetup-317777991",
    "name": "中文练习派对 | Mandarin Practice Party, Free Online Conversation Every Monday",
    "start": "2027-01-04T12:00:00.000Z",
@@ -847,6 +714,25 @@
    "online": true,
    "hosts": [
     "🌍 Stockholm Conversation Exchange | Daily Events!"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317979910",
+   "name": "No strings attached",
+   "start": "2027-01-04T14:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/in-person-aging-in-stockholm-meetup-group/events/317979910/",
+   "cover": "https://secure.meetupstatic.com/photos/event/4/1/4/f/600_537736719.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "In person aging in Stockholm Meetup Group"
    ],
    "sources": [
     "meetup"
@@ -1337,7 +1223,6 @@
     "meetup"
    ],
    "categories": [
-    "ai",
     "tech"
    ]
   },
@@ -1635,6 +1520,7 @@
    ],
    "categories": [
     "ai",
+    "games",
     "tech"
    ]
   },
@@ -1781,6 +1667,44 @@
    ]
   },
   {
+   "id": "meetup-317987846",
+   "name": "Skip the Awkward Mingle: Curated Business Networking in Stockholm",
+   "start": "2027-01-14T18:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-business-network-meetup-group/events/317987846/",
+   "cover": null,
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Business Network Meetup Group"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317870674",
+   "name": " 2 Hours to Freedom: Build a Job Hunt AI Agent with Claude",
+   "start": "2027-01-14T22:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/startup-guidance/events/317870674/",
+   "cover": null,
+   "place": "",
+   "online": true,
+   "hosts": [
+    "Swedish Startup Launchpad"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
    "id": "meetup-317860130",
    "name": "Dating Pitch Club Stockholm | 15 januari | Vänner pitchar sina singelvänner",
    "start": "2027-01-15T16:00:00.000Z",
@@ -1797,6 +1721,26 @@
    ],
    "categories": [
     "ai"
+   ]
+  },
+  {
+   "id": "evt-eAH73VjqCHUnvLD",
+   "name": "Wrap Up 2026, Make Pierogi",
+   "start": "2027-01-16T11:00:00.000Z",
+   "end": "2027-01-16T13:00:00.000Z",
+   "url": "https://luma.com/ax4w9l0m",
+   "cover": "https://images.lumacdn.com/uploads/6g/800fbac4-3501-4f47-8072-c79956905bc9.png",
+   "place": "Kungsholms kyrkoplan 4, Stockholm",
+   "online": false,
+   "hosts": [
+    "Sorora Club",
+    "Joy Cook Club"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "food"
    ]
   },
   {
@@ -2374,6 +2318,25 @@
    ],
    "categories": [
     "ai"
+   ]
+  },
+  {
+   "id": "meetup-317848592",
+   "name": "IA Meets AI: Music and AI Hackathon",
+   "start": "2027-01-28T14:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/ai-driven-sthlm/events/317848592/",
+   "cover": "https://secure.meetupstatic.com/photos/event/4/1/1/1/600_537616657.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "AI Driven STHLM."
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
    ]
   },
   {
