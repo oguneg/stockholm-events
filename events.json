@@ -1,85 +1,6 @@
 {
- "updated": "2026-12-28T12:51:29+00:00",
+ "updated": "2026-12-29T12:03:44+00:00",
  "events": [
-  {
-   "id": "meetup-317931854",
-   "name": "First contact",
-   "start": "2026-12-28T13:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/in-person-aging-in-stockholm-meetup-group/events/317931854/",
-   "cover": "https://secure.meetupstatic.com/photos/event/8/f/f/a/600_537696858.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "In person aging in Stockholm Meetup Group"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai",
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317750188",
-   "name": "Regular Monday Riichi in Stockholm @ TigerMahjong",
-   "start": "2026-12-28T16:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-riichi/events/317750188/",
-   "cover": "https://secure.meetupstatic.com/photos/event/9/3/8/8/600_535597768.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Japanese Riichi Mahjong Meetups 🦆 Ankan Club"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "meetup-317882447",
-   "name": "@@Back in a cafe@@ Shogi in Stockholm",
-   "start": "2026-12-28T16:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/japanese-chess-in-stockholm/events/317882447/",
-   "cover": null,
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Japanese Chess in Stockholm"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "meetup-317102183",
-   "name": "Your Team, Your Agents, Any AI: Running a Business with Zero Lock-in (Stockholm)",
-   "start": "2026-12-28T17:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/design_sprint/events/317102183/",
-   "cover": "https://secure.meetupstatic.com/photos/event/c/d/4/e/600_536752558.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "AI for All - Europe"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai",
-    "games",
-    "tech"
-   ]
-  },
   {
    "id": "meetup-317931764",
    "name": "Social Game Night",
@@ -175,6 +96,25 @@
    ],
    "categories": [
     "games",
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317145400",
+   "name": "Stockholm Culture Exchange & Friend Making Meetup",
+   "start": "2026-12-29T17:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/nordic-society/events/317145400/",
+   "cover": "https://secure.meetupstatic.com/photos/event/9/3/5/b/600_535177723.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Nordic Society"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
     "tech"
    ]
   },
@@ -351,6 +291,26 @@
    "categories": [
     "ai",
     "tech"
+   ]
+  },
+  {
+   "id": "meetup-317993949",
+   "name": "Wednesday 2h intermediate badminton @Enskede Rakethall",
+   "start": "2026-12-30T17:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/sthlm-sports-outdoors/events/317993949/",
+   "cover": "https://secure.meetupstatic.com/photos/event/8/7/9/3/600_452974707.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Sports & Outdoors"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai",
+    "games"
    ]
   },
   {
@@ -547,7 +507,6 @@
    ],
    "categories": [
     "ai",
-    "games",
     "tech"
    ]
   },
@@ -605,6 +564,7 @@
     "meetup"
    ],
    "categories": [
+    "ai",
     "tech"
    ]
   },
@@ -624,6 +584,7 @@
     "meetup"
    ],
    "categories": [
+    "games",
     "tech"
    ]
   },
@@ -739,6 +700,25 @@
    ],
    "categories": [
     "tech"
+   ]
+  },
+  {
+   "id": "meetup-317836927",
+   "name": "@@Back in a cafe@@ Shogi in Stockholm",
+   "start": "2027-01-04T16:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/japanese-chess-in-stockholm/events/317836927/",
+   "cover": null,
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Japanese Chess in Stockholm"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
    ]
   },
   {
@@ -911,6 +891,7 @@
     "meetup"
    ],
    "categories": [
+    "ai",
     "games",
     "tech"
    ]
@@ -1054,25 +1035,6 @@
    "alt_url": "https://www.meetup.com/stockholm-startup-founder-101/events/317827942/"
   },
   {
-   "id": "meetup-317849242",
-   "name": "Prata svenska, Medelhavsmuseet, fredagar 15 -17",
-   "start": "2027-01-08T14:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/prata-svenska/events/317849242/",
-   "cover": "https://secure.meetupstatic.com/photos/event/7/7/a/4/600_499230628.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Prata svenska med svenskar (Internationella Bekantskaper)"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai"
-   ]
-  },
-  {
    "id": "meetup-317886740",
    "name": "WineTalk Indoor&Oudoor Adventure session ",
    "start": "2027-01-08T15:00:00.000Z",
@@ -1102,6 +1064,25 @@
    "online": false,
    "hosts": [
     "Stockholm (Hässelby) Boardgames Meetup Group"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
+   ]
+  },
+  {
+   "id": "meetup-317977983",
+   "name": "Visning :  Stadsmuseet. Stadens ansikten: Fotografier, minnen och mysterier. ",
+   "start": "2027-01-09T14:15:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-sprakfika-meetup-group/events/317977983/",
+   "cover": "https://secure.meetupstatic.com/photos/event/e/8/a/3/600_537419555.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "IM Individuell Människohjälp"
    ],
    "sources": [
     "meetup"
@@ -1166,6 +1147,25 @@
    ],
    "categories": [
     "ai"
+   ]
+  },
+  {
+   "id": "meetup-317921601",
+   "name": "Regular Monday Riichi in Stockholm @ TigerMahjong",
+   "start": "2027-01-11T16:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-riichi/events/317921601/",
+   "cover": "https://secure.meetupstatic.com/photos/event/9/3/8/8/600_535597768.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Japanese Riichi Mahjong Meetups 🦆 Ankan Club"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
    ]
   },
   {
@@ -1301,6 +1301,7 @@
    ],
    "categories": [
     "ai",
+    "games",
     "tech"
    ]
   },
@@ -1612,7 +1613,7 @@
    "start": "2027-01-14T17:00:00.000Z",
    "end": null,
    "url": "https://www.meetup.com/stockholm-ai-machine-learning-and-computer-vision-meetup/events/317403922/",
-   "cover": "https://secure.meetupstatic.com/photos/event/c/5/2/7/600_537290471.jpeg",
+   "cover": "https://secure.meetupstatic.com/photos/event/7/f/2/8/600_537752552.jpeg",
    "place": "",
    "online": true,
    "hosts": [
@@ -1642,25 +1643,6 @@
    ],
    "sources": [
     "luma"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317603860",
-   "name": "The Garage Improv Comedy Club - at Hagagatan 48",
-   "start": "2027-01-14T18:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-acting-improv-meetup/events/317603860/",
-   "cover": "https://secure.meetupstatic.com/photos/event/4/9/8/e/600_537318830.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Acting & Improv Meetup"
-   ],
-   "sources": [
-    "meetup"
    ],
    "categories": [
     "tech"
@@ -2021,6 +2003,25 @@
    ]
   },
   {
+   "id": "meetup-318003188",
+   "name": "East European Dinner @Eurobar, Södermalm",
+   "start": "2027-01-20T17:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/dinner_buddies/events/318003188/",
+   "cover": null,
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Dinner Buddies"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
    "id": "evt-8Tbmx4pkJPnw1K0",
    "name": "Cancer Pulse Hackathon",
    "start": "2027-01-21T07:00:00.000Z",
@@ -2164,6 +2165,25 @@
    ]
   },
   {
+   "id": "meetup-317991503",
+   "name": "Improvised play + pre-show mingle",
+   "start": "2027-01-23T16:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/sthlm-art-improvised-theatre/events/317991503/",
+   "cover": "https://secure.meetupstatic.com/photos/event/7/0/a/e/600_537748846.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "STHLM - Art & Improvised Theatre"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
    "id": "evt-POkVww4ePNEzbq5",
    "name": "Nooga launch breakfast: GRC in every decision that matters",
    "start": "2027-01-25T07:30:00.000Z",
@@ -2297,6 +2317,25 @@
    ],
    "categories": [
     "tech"
+   ]
+  },
+  {
+   "id": "meetup-317789490",
+   "name": "Stale Data Is a Risk: Build Real-Time Iceberg Tables in BigQuery",
+   "start": "2027-01-27T18:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-data-sciece-odsc/events/317789490/",
+   "cover": "https://secure.meetupstatic.com/photos/event/6/c/e/0/600_537747872.jpeg",
+   "place": "",
+   "online": true,
+   "hosts": [
+    "ODSC AI Stockholm"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai"
    ]
   },
   {
@@ -2563,6 +2602,26 @@
    ],
    "categories": [
     "tech"
+   ]
+  },
+  {
+   "id": "evt-MAsRDze7OsgJ6Rz",
+   "name": "Designer Games Night",
+   "start": "2027-02-03T16:00:00.000Z",
+   "end": "2027-02-03T18:30:00.000Z",
+   "url": "https://luma.com/fjg06k5x",
+   "cover": "https://images.lumacdn.com/gallery-images/bo/e5cec21a-fe60-4c18-a82c-d79a4c6bcfbb",
+   "place": "Sergels Torg 3, Stockholm",
+   "online": false,
+   "hosts": [
+    "Laura Wiegand"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "games",
+    "arts"
    ]
   },
   {
