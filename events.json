@@ -1,123 +1,6 @@
 {
- "updated": "2026-12-31T11:58:28+00:00",
+ "updated": "2027-01-01T12:15:26+00:00",
  "events": [
-  {
-   "id": "evt-CHqb4QkC8N3gSzw",
-   "name": "MALANKA 2026",
-   "start": "2026-12-31T11:00:00.000Z",
-   "end": "2026-12-31T12:00:00.000Z",
-   "url": "https://luma.com/i4orhix3",
-   "cover": "https://images.lumacdn.com/uploads/6x/153f00d6-95d7-4e40-b76f-a0d8476af1cc.jpg",
-   "place": "Valborgsmässovägen 34, Hägersten",
-   "online": false,
-   "hosts": [
-    "Alina Yarosh"
-   ],
-   "sources": [
-    "luma"
-   ],
-   "categories": [
-    "arts"
-   ]
-  },
-  {
-   "id": "meetup-317521735",
-   "name": "Chinese dinner on New Year's Eve @Formosa, Gamla Stan",
-   "start": "2026-12-31T17:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/dinner_buddies/events/317521735/",
-   "cover": null,
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Dinner Buddies"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai",
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317790649",
-   "name": "Play Go/baduk/weiqi in Stockholm",
-   "start": "2026-12-31T17:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-go-club/events/317790649/",
-   "cover": "https://secure.meetupstatic.com/photos/event/6/8/e/b/600_479426859.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Go Club"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games",
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317167881",
-   "name": "Stay tuned! Follow us on instagram👋",
-   "start": "2026-12-31T18:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/sthlm-hikers-outdoors-group/events/317167881/",
-   "cover": null,
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Sthlm Hikers - outdoors group"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317888681",
-   "name": "New Year's Eve with Nordic Society 🎉 ",
-   "start": "2026-12-31T18:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/nordic-society/events/317888681/",
-   "cover": "https://secure.meetupstatic.com/photos/event/a/7/e/4/600_537642980.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Nordic Society"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317980514",
-   "name": "New Year Pub Crawl + Games + Clubbing (Meet New People!)",
-   "start": "2026-12-31T19:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-pub-crawl/events/317980514/",
-   "cover": "https://secure.meetupstatic.com/photos/event/1/4/1/7/600_536405143.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Nightlife"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games",
-    "tech"
-   ]
-  },
   {
    "id": "meetup-317724667",
    "name": "Mae Thai River, 30% discount @Drottninggatan",
@@ -155,6 +38,45 @@
    ],
    "categories": [
     "games"
+   ]
+  },
+  {
+   "id": "meetup-318031839",
+   "name": "Friday Badminton | Advanced & Advanced+ | Enskede",
+   "start": "2027-01-01T17:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-casual-sports-meetup-group/events/318031839/",
+   "cover": "https://secure.meetupstatic.com/photos/event/2/c/f/600_537780719.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Casual Sports Meetup Group"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
+   ]
+  },
+  {
+   "id": "meetup-317995912",
+   "name": "Pub Crawl + Games + Clubbing (Meet New People!)",
+   "start": "2027-01-01T20:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-pub-crawl/events/317995912/",
+   "cover": "https://secure.meetupstatic.com/photos/event/1/4/1/7/600_536405143.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Nightlife"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games",
+    "tech"
    ]
   },
   {
@@ -232,25 +154,6 @@
    ],
    "categories": [
     "tech"
-   ]
-  },
-  {
-   "id": "meetup-317821110",
-   "name": "Sunday Church Service",
-   "start": "2027-01-03T11:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-new-church-meetup-group/events/317821110/",
-   "cover": "https://secure.meetupstatic.com/photos/event/5/8/d/0/600_532702736.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm New Church Meetup Group"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
    ]
   },
   {
@@ -368,25 +271,6 @@
    ]
   },
   {
-   "id": "meetup-318015955",
-   "name": "Watercolor Moments ✨️ Paint, Relax & Create🎨☕️",
-   "start": "2027-01-04T13:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-art-hobby-group/events/318015955/",
-   "cover": "https://secure.meetupstatic.com/photos/event/7/c/f/0/600_536491984.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Art & Hobby Group"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
    "id": "meetup-317979910",
    "name": "No strings attached",
    "start": "2027-01-04T14:00:00.000Z",
@@ -422,6 +306,25 @@
    ],
    "categories": [
     "games"
+   ]
+  },
+  {
+   "id": "meetup-317931129",
+   "name": "Café português-sueco | Portugisisk-svenskt språkkafé",
+   "start": "2027-01-04T16:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/intercambio/events/317931129/",
+   "cover": "https://secure.meetupstatic.com/photos/event/8/3/f/600_500102111.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Language Exchange - STOCKHOLM"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
    ]
   },
   {
@@ -695,6 +598,25 @@
    ]
   },
   {
+   "id": "meetup-317895409",
+   "name": "Weekly Climbing Meetup (All Levels Welcome)",
+   "start": "2027-01-06T17:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholmexpat/events/317895409/",
+   "cover": "https://secure.meetupstatic.com/photos/event/a/e/0/1/600_535964545.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "The Stockholm Expat Meetup Group"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
    "id": "meetup-317671290",
    "name": "Become an AI Builder in 2027: Inside the ODSC AI Accelerator",
    "start": "2027-01-06T18:00:00.000Z",
@@ -789,8 +711,65 @@
     "meetup"
    ],
    "categories": [
+    "ai"
+   ]
+  },
+  {
+   "id": "meetup-316621906",
+   "name": "Fransk-svenskt språkcafé Café linguistique français-suédois",
+   "start": "2027-01-07T16:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/intercambio/events/316621906/",
+   "cover": "https://secure.meetupstatic.com/photos/event/9/f/b/9/600_531640889.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Language Exchange - STOCKHOLM"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
     "ai",
     "tech"
+   ]
+  },
+  {
+   "id": "meetup-317875240",
+   "name": "Thursday MCR Mahjong in Stockholm",
+   "start": "2027-01-07T16:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/tiger-mahjong-games/events/317875240/",
+   "cover": "https://secure.meetupstatic.com/photos/event/7/1/d/5/600_535829141.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Tiger Mahjong & Games"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
+   ]
+  },
+  {
+   "id": "evt-mQ9UhPlih3CXbR3",
+   "name": "Super Intelligence Creators Circle Stockholm (Online)",
+   "start": "2027-01-07T17:00:00.000Z",
+   "end": "2027-01-07T17:30:00.000Z",
+   "url": "https://luma.com/u8u8h63s",
+   "cover": "https://images.lumacdn.com/uploads/be/6bded4e4-3334-4d91-8fce-2801a548543c.jpg",
+   "place": "Odengatan 53, Stockholm",
+   "online": false,
+   "hosts": [
+    "Ilai Bachrach"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "ai"
    ]
   },
   {
@@ -813,21 +792,43 @@
    ]
   },
   {
-   "id": "meetup-317788434",
-   "name": "Fantasy Book Club Fika",
+   "id": "meetup-317875452",
+   "name": "Play Go/baduk/weiqi in Stockholm",
    "start": "2027-01-07T17:00:00.000Z",
    "end": null,
-   "url": "https://www.meetup.com/the_fantasy_bookclub/events/317788434/",
-   "cover": "https://secure.meetupstatic.com/photos/event/1/6/f/2/600_530405874.jpeg",
+   "url": "https://www.meetup.com/stockholm-go-club/events/317875452/",
+   "cover": "https://secure.meetupstatic.com/photos/event/6/8/e/b/600_479426859.jpeg",
    "place": "",
    "online": false,
    "hosts": [
-    "The Fantasy Book Club"
+    "Stockholm Go Club"
    ],
    "sources": [
     "meetup"
    ],
    "categories": [
+    "games",
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-318032515",
+   "name": "PEACE IS GOOD FOR YOU!",
+   "start": "2027-01-07T18:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/practical-philosophy-club-stockholm/events/318032515/",
+   "cover": "https://secure.meetupstatic.com/photos/event/5/d/e/c/600_537504044.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Practical Philosophy 🇸🇪 Stockholm"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai",
+    "games",
     "tech"
    ]
   },
@@ -1340,7 +1341,6 @@
     "meetup"
    ],
    "categories": [
-    "ai",
     "tech"
    ]
   },
@@ -1379,7 +1379,6 @@
     "meetup"
    ],
    "categories": [
-    "ai",
     "tech"
    ]
   },
@@ -1525,6 +1524,25 @@
    ],
    "categories": [
     "tech"
+   ]
+  },
+  {
+   "id": "evt-njKqtKpOGAmZSI4",
+   "name": "Big Sing-Along Night 🎤 Bad Singers Very Welcome",
+   "start": "2027-01-14T18:00:00.000Z",
+   "end": "2027-01-14T22:00:00.000Z",
+   "url": "https://luma.com/uiazqdkp",
+   "cover": "https://images.lumacdn.com/uploads/69/1e4481fb-fe72-49fc-a0d8-0a6ec4e5e42f.jpg",
+   "place": "Fatbursgatan 1, Stockholm",
+   "online": false,
+   "hosts": [
+    "Ash Abbasi"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "arts"
    ]
   },
   {
@@ -1717,6 +1735,7 @@
     "meetup"
    ],
    "categories": [
+    "ai",
     "tech"
    ]
   },
@@ -1836,6 +1855,7 @@
     "meetup"
    ],
    "categories": [
+    "ai",
     "games",
     "tech"
    ]
@@ -1959,6 +1979,25 @@
    ]
   },
   {
+   "id": "meetup-317704510",
+   "name": "Blockchain Privacy for Institutions",
+   "start": "2027-01-20T16:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/lfdt-sweden/events/317704510/",
+   "cover": "https://secure.meetupstatic.com/photos/event/6/a/1/600_537421697.jpeg",
+   "place": "",
+   "online": true,
+   "hosts": [
+    "LFDT Sweden"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
    "id": "evt-6D3pwCVDyZ3QOMj",
    "name": "Workshop: Trust, but test your AI agent in n8n",
    "start": "2027-01-20T16:30:00.000Z",
@@ -2010,6 +2049,26 @@
    "hosts": [
     "Jenny Barreto",
     "Sorora Club"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "arts"
+   ]
+  },
+  {
+   "id": "evt-uuVYrFiMXF53rvX",
+   "name": "Skapa inifrån – Workshop med Maryam Khosravani",
+   "start": "2027-01-20T17:00:00.000Z",
+   "end": "2027-01-20T19:00:00.000Z",
+   "url": "https://luma.com/8i0frpp6",
+   "cover": "https://images.lumacdn.com/uploads/01/2efc97d3-e08d-4abe-8cf3-d9ca7c6a4843.png",
+   "place": "Rödabergsgatan 11, Stockholm",
+   "online": false,
+   "hosts": [
+    "Pooyeh Mobini",
+    "Maryam Khosravani"
    ],
    "sources": [
     "luma"
@@ -2119,7 +2178,8 @@
     "meetup"
    ],
    "categories": [
-    "ai"
+    "ai",
+    "tech"
    ]
   },
   {
