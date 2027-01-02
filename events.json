@@ -1,84 +1,6 @@
 {
- "updated": "2027-01-01T12:15:26+00:00",
+ "updated": "2027-01-02T11:09:16+00:00",
  "events": [
-  {
-   "id": "meetup-317724667",
-   "name": "Mae Thai River, 30% discount @Drottninggatan",
-   "start": "2027-01-01T17:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/dinner_buddies/events/317724667/",
-   "cover": null,
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Dinner Buddies"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai",
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317801462",
-   "name": "Friday Night Magic",
-   "start": "2027-01-01T17:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/gaming-events-at-dragons-lair-stockholm/events/317801462/",
-   "cover": "https://secure.meetupstatic.com/photos/event/4/8/4/8/600_509238504.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Gaming events at Dragon's Lair - Stockholm"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "meetup-318031839",
-   "name": "Friday Badminton | Advanced & Advanced+ | Enskede",
-   "start": "2027-01-01T17:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-casual-sports-meetup-group/events/318031839/",
-   "cover": "https://secure.meetupstatic.com/photos/event/2/c/f/600_537780719.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Casual Sports Meetup Group"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games"
-   ]
-  },
-  {
-   "id": "meetup-317995912",
-   "name": "Pub Crawl + Games + Clubbing (Meet New People!)",
-   "start": "2027-01-01T20:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholm-pub-crawl/events/317995912/",
-   "cover": "https://secure.meetupstatic.com/photos/event/1/4/1/7/600_536405143.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Stockholm Nightlife"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "games",
-    "tech"
-   ]
-  },
   {
    "id": "meetup-317809562",
    "name": "Intercambio sueco español/Utbyte svenska spanska",
@@ -133,7 +55,6 @@
     "meetup"
    ],
    "categories": [
-    "ai",
     "tech"
    ]
   },
@@ -172,6 +93,26 @@
     "meetup"
    ],
    "categories": [
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-318015707",
+   "name": "Intermediate - Advanced ENGLISH",
+   "start": "2027-01-03T12:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/intercambio/events/318015707/",
+   "cover": null,
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Language Exchange - STOCKHOLM"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai",
     "tech"
    ]
   },
@@ -309,25 +250,6 @@
    ]
   },
   {
-   "id": "meetup-317931129",
-   "name": "Café português-sueco | Portugisisk-svenskt språkkafé",
-   "start": "2027-01-04T16:30:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/intercambio/events/317931129/",
-   "cover": "https://secure.meetupstatic.com/photos/event/8/3/f/600_500102111.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "Language Exchange - STOCKHOLM"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
    "id": "meetup-317957713",
    "name": "Objective Knowledge kap.7",
    "start": "2027-01-04T17:00:00.000Z",
@@ -352,6 +274,25 @@
    "start": "2027-01-04T23:00:00.000Z",
    "end": null,
    "url": "https://www.meetup.com/startup-guidance/events/317845388/",
+   "cover": null,
+   "place": "",
+   "online": true,
+   "hosts": [
+    "Swedish Startup Launchpad"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-317365693",
+   "name": "How to Become the Person Organizations Want to Promote ",
+   "start": "2027-01-04T23:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/startup-guidance/events/317365693/",
    "cover": null,
    "place": "",
    "online": true,
@@ -554,7 +495,6 @@
     "meetup"
    ],
    "categories": [
-    "ai",
     "games",
     "tech"
    ]
@@ -589,25 +529,6 @@
    "online": true,
    "hosts": [
     "🌍 Stockholm Conversation Exchange | Daily Events!"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "tech"
-   ]
-  },
-  {
-   "id": "meetup-317895409",
-   "name": "Weekly Climbing Meetup (All Levels Welcome)",
-   "start": "2027-01-06T17:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/stockholmexpat/events/317895409/",
-   "cover": "https://secure.meetupstatic.com/photos/event/a/e/0/1/600_535964545.jpeg",
-   "place": "",
-   "online": false,
-   "hosts": [
-    "The Stockholm Expat Meetup Group"
    ],
    "sources": [
     "meetup"
@@ -696,25 +617,6 @@
    ]
   },
   {
-   "id": "meetup-317749527",
-   "name": "Kong Konnect 2027: Platform Roadmap & Vision",
-   "start": "2027-01-07T16:00:00.000Z",
-   "end": null,
-   "url": "https://www.meetup.com/kong-stockholm/events/317749527/",
-   "cover": "https://secure.meetupstatic.com/photos/event/1/7/4/3/600_537485955.jpeg",
-   "place": "",
-   "online": true,
-   "hosts": [
-    "Kong/STOCKHOLM"
-   ],
-   "sources": [
-    "meetup"
-   ],
-   "categories": [
-    "ai"
-   ]
-  },
-  {
    "id": "meetup-316621906",
    "name": "Fransk-svenskt språkcafé Café linguistique français-suédois",
    "start": "2027-01-07T16:00:00.000Z",
@@ -730,7 +632,6 @@
     "meetup"
    ],
    "categories": [
-    "ai",
     "tech"
    ]
   },
@@ -872,6 +773,63 @@
    ]
   },
   {
+   "id": "meetup-317887402",
+   "name": "Friday Night Magic",
+   "start": "2027-01-08T17:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/gaming-events-at-dragons-lair-stockholm/events/317887402/",
+   "cover": "https://secure.meetupstatic.com/photos/event/4/8/4/8/600_509238504.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Gaming events at Dragon's Lair - Stockholm"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
+   ]
+  },
+  {
+   "id": "meetup-318050345",
+   "name": "🏸 Friday Badminton – Advanced Players: Enskede",
+   "start": "2027-01-08T17:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/stockholm-casual-sports-meetup-group/events/318050345/",
+   "cover": null,
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Stockholm Casual Sports Meetup Group"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
+   ]
+  },
+  {
+   "id": "evt-4l115zb0FhHgEGH",
+   "name": "Field Trip: Philharmonic Day",
+   "start": "2027-01-09T09:00:00.000Z",
+   "end": "2027-01-09T14:00:00.000Z",
+   "url": "https://luma.com/mvpbe9xh",
+   "cover": "https://images.unsplash.com/photo-1522878308970-972ec5eedc0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwxMnx8YXJ0JTIwZXhoaWJpdGlvbnxlbnwwfHx8fDE3Njc4MjA2ODV8Mg&ixlib=rb-4.1.0&q=80&w=1080",
+   "place": "Kungsgatan 43, Stockholm",
+   "online": false,
+   "hosts": [
+    "Laura Wiegand"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "arts"
+   ]
+  },
+  {
    "id": "meetup-317833852",
    "name": "Hässelby boardgame meetup",
    "start": "2027-01-09T12:00:00.000Z",
@@ -891,16 +849,16 @@
    ]
   },
   {
-   "id": "meetup-317977983",
-   "name": "Visning :  Stadsmuseet. Stadens ansikten: Fotografier, minnen och mysterier. ",
-   "start": "2027-01-09T14:15:00.000Z",
+   "id": "meetup-318044048",
+   "name": "Sjung HU för att förändra ditt liv",
+   "start": "2027-01-09T12:00:00.000Z",
    "end": null,
-   "url": "https://www.meetup.com/stockholm-sprakfika-meetup-group/events/317977983/",
-   "cover": "https://secure.meetupstatic.com/photos/event/e/8/a/3/600_537419555.jpeg",
+   "url": "https://www.meetup.com/stockholm-eckankar/events/318044048/",
+   "cover": "https://secure.meetupstatic.com/photos/event/e/7/e/e/600_535859374.jpeg",
    "place": "",
    "online": false,
    "hosts": [
-    "IM Individuell Människohjälp"
+    "Stockholm mötesplats för andliga upplevelser - Eckankar"
    ],
    "sources": [
     "meetup"
@@ -1026,6 +984,25 @@
    ]
   },
   {
+   "id": "evt-K0yxPmBDXjiuPYs",
+   "name": "Ignite 2027: A Breathwork Journey with Sofia & Lars",
+   "start": "2027-01-11T18:45:00.000Z",
+   "end": "2027-01-11T19:45:00.000Z",
+   "url": "https://luma.com/a37589kc",
+   "cover": "https://images.lumacdn.com/uploads/6h/481546a5-b4d4-4e02-bd20-aa9a9bb40536.jpg",
+   "place": "Sankt Paulsgatan 22, Stockholm",
+   "online": false,
+   "hosts": [
+    "Lars Engström Zomorodian"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "wellness"
+   ]
+  },
+  {
    "id": "meetup-317825498",
    "name": "GitHub Copilot App Hands-On: From Sessions to Pull Requests",
    "start": "2027-01-12T07:00:00.000Z",
@@ -1097,6 +1074,25 @@
    ],
    "sources": [
     "luma"
+   ],
+   "categories": [
+    "tech"
+   ]
+  },
+  {
+   "id": "meetup-318055494",
+   "name": "Knacka Koden tillsammans! (2027 kick-off!)",
+   "start": "2027-01-12T16:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/friends-of-46elks-stockholm/events/318055494/",
+   "cover": "https://secure.meetupstatic.com/photos/event/7/a/5/4/600_537811316.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Friends of 46elks Stockholm"
+   ],
+   "sources": [
+    "meetup"
    ],
    "categories": [
     "tech"
@@ -1303,6 +1299,26 @@
    ],
    "categories": [
     "ai"
+   ]
+  },
+  {
+   "id": "evt-HKO4yd49nFCwz75",
+   "name": "The Inner Science of Happiness - Can we train our minds to be happier?",
+   "start": "2027-01-13T17:00:00.000Z",
+   "end": "2027-01-13T19:00:00.000Z",
+   "url": "https://luma.com/mvbw35s0",
+   "cover": "https://images.lumacdn.com/uploads/ea/71d86aa8-c8ce-41d3-a095-6cf9ee98e61d.png",
+   "place": "Majorsgatan 7, Stockholm",
+   "online": false,
+   "hosts": [
+    "Happiness Leadership Institute",
+    "Gina Azaric"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "wellness"
    ]
   },
   {
@@ -1642,6 +1658,25 @@
    ]
   },
   {
+   "id": "meetup-317967088",
+   "name": "Sichuan Mahjong Night: A Classic Chinese Social Game",
+   "start": "2027-01-15T16:30:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/tiger-mahjong-games/events/317967088/",
+   "cover": "https://secure.meetupstatic.com/photos/event/7/3/6/9/600_535829545.jpeg",
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Tiger Mahjong & Games"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "games"
+   ]
+  },
+  {
    "id": "evt-k7KZyWsuHagTzFe",
    "name": "The Year That Has Passed",
    "start": "2027-01-15T17:00:00.000Z",
@@ -1775,7 +1810,27 @@
    ],
    "categories": [
     "ai",
+    "games",
     "tech"
+   ]
+  },
+  {
+   "id": "meetup-318003271",
+   "name": "French Dinner 30% food discount @Bistro Marie, Östermalm",
+   "start": "2027-01-17T17:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/dinner_buddies/events/318003271/",
+   "cover": null,
+   "place": "",
+   "online": false,
+   "hosts": [
+    "Dinner Buddies"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai"
    ]
   },
   {
@@ -2240,6 +2295,26 @@
    ]
   },
   {
+   "id": "evt-SjBuaA7wfrvVze4",
+   "name": "2027 Vision board | In English",
+   "start": "2027-01-23T09:30:00.000Z",
+   "end": "2027-01-23T11:50:00.000Z",
+   "url": "https://luma.com/fhz854w1",
+   "cover": "https://images.lumacdn.com/uploads/94/f8a3d2f6-c260-41f5-81ef-712191a93a63.jpg",
+   "place": "Kungsholms kyrkoplan 4, Stockholm",
+   "online": false,
+   "hosts": [
+    "Fátima Olmedo",
+    "Sorora Club"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "arts"
+   ]
+  },
+  {
    "id": "evt-VSYFLoRLSlwz76v",
    "name": "FPV Drone Assembly Workshop with STFU Tacticats",
    "start": "2027-01-23T11:00:00.000Z",
@@ -2375,6 +2450,48 @@
    "categories": [
     "arts",
     "family"
+   ]
+  },
+  {
+   "id": "meetup-317907384",
+   "name": "Outlook for 2027 – Modern Data Infrastructure, AI & Marketing Tech Setup || FREE",
+   "start": "2027-01-27T10:00:00.000Z",
+   "end": null,
+   "url": "https://www.meetup.com/analytics-pioneers-stockholm/events/317907384/",
+   "cover": "https://secure.meetupstatic.com/photos/event/3/3/2/1/600_537673089.jpeg",
+   "place": "",
+   "online": true,
+   "hosts": [
+    "Analytics Pioneers Stockholm"
+   ],
+   "sources": [
+    "meetup"
+   ],
+   "categories": [
+    "ai"
+   ]
+  },
+  {
+   "id": "evt-tQTXlLX6RgmF7ov",
+   "name": "GoodTribes & Plattform: Build Real Impact Together",
+   "start": "2027-01-27T16:00:00.000Z",
+   "end": "2027-01-27T20:00:00.000Z",
+   "url": "https://luma.com/lv46aymf",
+   "cover": "https://images.lumacdn.com/uploads/wl/355d4232-570f-493c-bcca-a68fb6b88ef1.jpg",
+   "place": "Tulegatan 11, Stockholm",
+   "online": false,
+   "hosts": [
+    "Mattias Hemmingsson",
+    "Arezou",
+    "Theo Mylonidis",
+    "Julien Bisconti",
+    "Niklas Gunnäs"
+   ],
+   "sources": [
+    "luma"
+   ],
+   "categories": [
+    "tech"
    ]
   },
   {
